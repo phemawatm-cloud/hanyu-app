@@ -1,0 +1,4 @@
+# Default configuration: dry-run is always the starting mode (CORE-010).
+mode: dry-run
+network: deny
+progressStore: memory

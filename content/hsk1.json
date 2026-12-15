@@ -1,0 +1,3435 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "0.1.0",
+ "status": "unreviewed",
+ "source": {
+  "wordList": "HSK 3.0 level 1 (2021 list, 500 words) from ivankra/hsk30 hsk30.csv, MIT; 300 words chosen by situation (DEC-056)",
+  "thai": "written by Claude, not reviewed by a Chinese speaker"
+ },
+ "lessons": [
+  {
+   "id": "L01",
+   "title": "พินอิน วรรณยุกต์ และตัวเลข",
+   "words": [
+    {
+     "id": "w001",
+     "hanzi": "一",
+     "pinyin": "yī",
+     "thai": "หนึ่ง",
+     "reviewed": false,
+     "hskId": "L1-0427"
+    },
+    {
+     "id": "w002",
+     "hanzi": "二",
+     "pinyin": "èr",
+     "thai": "สอง",
+     "reviewed": false,
+     "hskId": "L1-0098"
+    },
+    {
+     "id": "w003",
+     "hanzi": "三",
+     "pinyin": "sān",
+     "thai": "สาม",
+     "reviewed": false,
+     "hskId": "L1-0311"
+    },
+    {
+     "id": "w004",
+     "hanzi": "四",
+     "pinyin": "sì",
+     "thai": "สี่",
+     "reviewed": false,
+     "hskId": "L1-0351"
+    },
+    {
+     "id": "w005",
+     "hanzi": "五",
+     "pinyin": "wǔ",
+     "thai": "ห้า",
+     "reviewed": false,
+     "hskId": "L1-0382"
+    },
+    {
+     "id": "w006",
+     "hanzi": "六",
+     "pinyin": "liù",
+     "thai": "หก",
+     "reviewed": false,
+     "hskId": "L1-0217"
+    },
+    {
+     "id": "w007",
+     "hanzi": "七",
+     "pinyin": "qī",
+     "thai": "เจ็ด",
+     "reviewed": false,
+     "hskId": "L1-0286"
+    },
+    {
+     "id": "w008",
+     "hanzi": "八",
+     "pinyin": "bā",
+     "thai": "แปด",
+     "reviewed": false,
+     "hskId": "L1-0003"
+    },
+    {
+     "id": "w009",
+     "hanzi": "九",
+     "pinyin": "jiǔ",
+     "thai": "เก้า",
+     "reviewed": false,
+     "hskId": "L1-0185"
+    },
+    {
+     "id": "w010",
+     "hanzi": "十",
+     "pinyin": "shí",
+     "thai": "สิบ",
+     "reviewed": false,
+     "hskId": "L1-0332"
+    },
+    {
+     "id": "w011",
+     "hanzi": "零",
+     "pinyin": "líng",
+     "thai": "ศูนย์",
+     "reviewed": false,
+     "hskId": "L1-0216"
+    },
+    {
+     "id": "w012",
+     "hanzi": "两",
+     "pinyin": "liǎng",
+     "thai": "สอง (ใช้นำหน้าลักษณนาม)",
+     "reviewed": false,
+     "hskId": "L1-0215"
+    },
+    {
+     "id": "w013",
+     "hanzi": "百",
+     "pinyin": "bǎi",
+     "thai": "ร้อย",
+     "reviewed": false,
+     "hskId": "L1-0008"
+    },
+    {
+     "id": "w014",
+     "hanzi": "半",
+     "pinyin": "bàn",
+     "thai": "ครึ่ง",
+     "reviewed": false,
+     "hskId": "L1-0010"
+    },
+    {
+     "id": "w015",
+     "hanzi": "几",
+     "pinyin": "jǐ",
+     "thai": "กี่ (ถามจำนวนไม่มาก)",
+     "reviewed": false,
+     "hskId": "L1-0165"
+    },
+    {
+     "id": "w016",
+     "hanzi": "多少",
+     "pinyin": "duōshao",
+     "thai": "เท่าไร / กี่",
+     "reviewed": false,
+     "hskId": "L1-0095"
+    },
+    {
+     "id": "w017",
+     "hanzi": "个",
+     "pinyin": "gè",
+     "thai": "ลักษณนามทั่วไป (ชิ้น คน อัน)",
+     "reviewed": false,
+     "hskId": "L1-0120"
+    },
+    {
+     "id": "w018",
+     "hanzi": "你",
+     "pinyin": "nǐ",
+     "thai": "คุณ / เธอ",
+     "reviewed": false,
+     "hskId": "L1-0271"
+    },
+    {
+     "id": "w019",
+     "hanzi": "我",
+     "pinyin": "wǒ",
+     "thai": "ฉัน",
+     "reviewed": false,
+     "hskId": "L1-0380"
+    },
+    {
+     "id": "w020",
+     "hanzi": "他",
+     "pinyin": "tā",
+     "thai": "เขา (ผู้ชาย)",
+     "reviewed": false,
+     "hskId": "L1-0354"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L01-1",
+     "hanzi": "一二三四五六七八九十",
+     "pinyin": "yī èr sān sì wǔ liù qī bā jiǔ shí",
+     "thai": "หนึ่งถึงสิบ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L01-2",
+     "hanzi": "二百零五",
+     "pinyin": "èr bǎi líng wǔ",
+     "thai": "สองร้อยห้า",
+     "reviewed": false
+    },
+    {
+     "id": "s-L01-3",
+     "hanzi": "你几个？我三个。",
+     "pinyin": "nǐ jǐ gè? wǒ sān gè.",
+     "thai": "คุณกี่ชิ้น ฉันสามชิ้น",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L01",
+     "title": "พินอิน วรรณยุกต์ และตัวเลข",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "几个？",
+       "pinyin": "jǐ gè?",
+       "thai": "กี่ชิ้น",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "三个。",
+       "pinyin": "sān gè.",
+       "thai": "สามชิ้น",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "多少？",
+       "pinyin": "duōshao?",
+       "thai": "เท่าไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "一百。",
+       "pinyin": "yībǎi.",
+       "thai": "หนึ่งร้อย",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "title": "ทักทายและมารยาท",
+   "words": [
+    {
+     "id": "w021",
+     "hanzi": "您",
+     "pinyin": "nín",
+     "thai": "คุณ (สุภาพ)",
+     "reviewed": false,
+     "hskId": "L1-0274"
+    },
+    {
+     "id": "w022",
+     "hanzi": "好",
+     "pinyin": "hǎo",
+     "thai": "ดี",
+     "reviewed": false,
+     "hskId": "L1-0138"
+    },
+    {
+     "id": "w023",
+     "hanzi": "对",
+     "pinyin": "duì",
+     "thai": "ถูก / ใช่",
+     "reviewed": false,
+     "hskId": "L1-0092"
+    },
+    {
+     "id": "w024",
+     "hanzi": "谢谢",
+     "pinyin": "xièxie",
+     "thai": "ขอบคุณ",
+     "reviewed": false,
+     "hskId": "L1-0410"
+    },
+    {
+     "id": "w025",
+     "hanzi": "不客气",
+     "pinyin": "bù kèqì",
+     "thai": "ไม่ต้องเกรงใจ / ยินดี",
+     "reviewed": false,
+     "hskId": "L1-0032"
+    },
+    {
+     "id": "w026",
+     "hanzi": "对不起",
+     "pinyin": "duìbuqǐ",
+     "thai": "ขอโทษ",
+     "reviewed": false,
+     "hskId": "L1-0093"
+    },
+    {
+     "id": "w027",
+     "hanzi": "没关系",
+     "pinyin": "méi guānxi",
+     "thai": "ไม่เป็นไร",
+     "reviewed": false,
+     "hskId": "L1-0233"
+    },
+    {
+     "id": "w028",
+     "hanzi": "再见",
+     "pinyin": "zàijiàn",
+     "thai": "ลาก่อน",
+     "reviewed": false,
+     "hskId": "L1-0454"
+    },
+    {
+     "id": "w029",
+     "hanzi": "请",
+     "pinyin": "qǐng",
+     "thai": "กรุณา / เชิญ",
+     "reviewed": false,
+     "hskId": "L1-0296"
+    },
+    {
+     "id": "w030",
+     "hanzi": "请问",
+     "pinyin": "qǐngwèn",
+     "thai": "ขอถามหน่อย",
+     "reviewed": false,
+     "hskId": "L1-0299"
+    },
+    {
+     "id": "w031",
+     "hanzi": "是",
+     "pinyin": "shì",
+     "thai": "เป็น / คือ",
+     "reviewed": false,
+     "hskId": "L1-0337"
+    },
+    {
+     "id": "w032",
+     "hanzi": "不",
+     "pinyin": "bù",
+     "thai": "ไม่",
+     "reviewed": false,
+     "hskId": "L1-0034"
+    },
+    {
+     "id": "w033",
+     "hanzi": "吗",
+     "pinyin": "ma",
+     "thai": "ไหม (คำลงท้ายคำถาม)",
+     "reviewed": false,
+     "hskId": "L1-0227"
+    },
+    {
+     "id": "w034",
+     "hanzi": "叫",
+     "pinyin": "jiào",
+     "thai": "ชื่อ / เรียกว่า",
+     "reviewed": false,
+     "hskId": "L1-0176"
+    },
+    {
+     "id": "w035",
+     "hanzi": "什么",
+     "pinyin": "shénme",
+     "thai": "อะไร",
+     "reviewed": false,
+     "hskId": "L1-0328"
+    },
+    {
+     "id": "w036",
+     "hanzi": "名字",
+     "pinyin": "míngzi",
+     "thai": "ชื่อ",
+     "reviewed": false,
+     "hskId": "L1-0245"
+    },
+    {
+     "id": "w037",
+     "hanzi": "她",
+     "pinyin": "tā",
+     "thai": "เธอ (ผู้หญิง)",
+     "reviewed": false,
+     "hskId": "L1-0356"
+    },
+    {
+     "id": "w038",
+     "hanzi": "你们",
+     "pinyin": "nǐmen",
+     "thai": "พวกคุณ",
+     "reviewed": false,
+     "hskId": "L1-0272"
+    },
+    {
+     "id": "w039",
+     "hanzi": "我们",
+     "pinyin": "wǒmen",
+     "thai": "พวกเรา",
+     "reviewed": false,
+     "hskId": "L1-0381"
+    },
+    {
+     "id": "w040",
+     "hanzi": "他们",
+     "pinyin": "tāmen",
+     "thai": "พวกเขา",
+     "reviewed": false,
+     "hskId": "L1-0355"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L02-1",
+     "hanzi": "你好！你叫什么名字？",
+     "pinyin": "nǐ hǎo! nǐ jiào shénme míngzi?",
+     "thai": "สวัสดี คุณชื่ออะไร",
+     "reviewed": false
+    },
+    {
+     "id": "s-L02-2",
+     "hanzi": "谢谢！不客气。",
+     "pinyin": "xièxie! bù kèqì.",
+     "thai": "ขอบคุณ ไม่ต้องเกรงใจ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L02-3",
+     "hanzi": "对不起！没关系。",
+     "pinyin": "duìbuqǐ! méi guānxi.",
+     "thai": "ขอโทษ ไม่เป็นไร",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L02",
+     "title": "ทักทายและมารยาท",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你好！",
+       "pinyin": "nǐ hǎo!",
+       "thai": "สวัสดี",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "你好！",
+       "pinyin": "nǐ hǎo!",
+       "thai": "สวัสดี",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "请问，你叫什么名字？",
+       "pinyin": "qǐngwèn, nǐ jiào shénme míngzi?",
+       "thai": "ขอถามหน่อย คุณชื่ออะไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我叫王明。",
+       "pinyin": "wǒ jiào Wáng Míng.",
+       "thai": "ฉันชื่อหวังหมิง",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "谢谢！再见！",
+       "pinyin": "xièxie! zàijiàn!",
+       "thai": "ขอบคุณ ลาก่อน",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "不客气，再见！",
+       "pinyin": "bù kèqì, zàijiàn!",
+       "thai": "ไม่ต้องเกรงใจ ลาก่อน",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "title": "ครอบครัวและเพื่อน",
+   "words": [
+    {
+     "id": "w041",
+     "hanzi": "爸爸",
+     "pinyin": "bàba",
+     "thai": "พ่อ",
+     "reviewed": false,
+     "hskId": "L1-0004"
+    },
+    {
+     "id": "w042",
+     "hanzi": "妈妈",
+     "pinyin": "māma",
+     "thai": "แม่",
+     "reviewed": false,
+     "hskId": "L1-0224"
+    },
+    {
+     "id": "w043",
+     "hanzi": "哥哥",
+     "pinyin": "gēge",
+     "thai": "พี่ชาย",
+     "reviewed": false,
+     "hskId": "L1-0118"
+    },
+    {
+     "id": "w044",
+     "hanzi": "姐姐",
+     "pinyin": "jiějie",
+     "thai": "พี่สาว",
+     "reviewed": false,
+     "hskId": "L1-0178"
+    },
+    {
+     "id": "w045",
+     "hanzi": "弟弟",
+     "pinyin": "dìdi",
+     "thai": "น้องชาย",
+     "reviewed": false,
+     "hskId": "L1-0074"
+    },
+    {
+     "id": "w046",
+     "hanzi": "妹妹",
+     "pinyin": "mèimei",
+     "thai": "น้องสาว",
+     "reviewed": false,
+     "hskId": "L1-0237"
+    },
+    {
+     "id": "w047",
+     "hanzi": "爷爷",
+     "pinyin": "yéye",
+     "thai": "ปู่ (พ่อของพ่อ)",
+     "reviewed": false,
+     "hskId": "L1-0424"
+    },
+    {
+     "id": "w048",
+     "hanzi": "奶奶",
+     "pinyin": "nǎinai",
+     "thai": "ย่า (แม่ของพ่อ)",
+     "reviewed": false,
+     "hskId": "L1-0260"
+    },
+    {
+     "id": "w049",
+     "hanzi": "儿子",
+     "pinyin": "érzi",
+     "thai": "ลูกชาย",
+     "reviewed": false,
+     "hskId": "L1-0097"
+    },
+    {
+     "id": "w050",
+     "hanzi": "女儿",
+     "pinyin": "nǚ'ér",
+     "thai": "ลูกสาว",
+     "reviewed": false,
+     "hskId": "L1-0277"
+    },
+    {
+     "id": "w051",
+     "hanzi": "家",
+     "pinyin": "jiā",
+     "thai": "บ้าน / ครอบครัว",
+     "reviewed": false,
+     "hskId": "L1-0169"
+    },
+    {
+     "id": "w052",
+     "hanzi": "家人",
+     "pinyin": "jiārén",
+     "thai": "คนในครอบครัว",
+     "reviewed": false,
+     "hskId": "L1-0171"
+    },
+    {
+     "id": "w053",
+     "hanzi": "孩子",
+     "pinyin": "háizi",
+     "thai": "เด็ก / ลูก",
+     "reviewed": false,
+     "hskId": "L1-0135"
+    },
+    {
+     "id": "w054",
+     "hanzi": "男孩儿",
+     "pinyin": "nánháir",
+     "thai": "เด็กชาย",
+     "reviewed": false,
+     "hskId": "L1-0262"
+    },
+    {
+     "id": "w055",
+     "hanzi": "女孩儿",
+     "pinyin": "nǚháir",
+     "thai": "เด็กหญิง",
+     "reviewed": false,
+     "hskId": "L1-0278"
+    },
+    {
+     "id": "w056",
+     "hanzi": "朋友",
+     "pinyin": "péngyou",
+     "thai": "เพื่อน",
+     "reviewed": false,
+     "hskId": "L1-0284"
+    },
+    {
+     "id": "w057",
+     "hanzi": "有",
+     "pinyin": "yǒu",
+     "thai": "มี",
+     "reviewed": false,
+     "hskId": "L1-0441"
+    },
+    {
+     "id": "w058",
+     "hanzi": "没有",
+     "pinyin": "méiyǒu",
+     "thai": "ไม่มี",
+     "reviewed": false,
+     "hskId": "L1-0236"
+    },
+    {
+     "id": "w059",
+     "hanzi": "和",
+     "pinyin": "hé",
+     "thai": "และ / กับ",
+     "reviewed": false,
+     "hskId": "L1-0145"
+    },
+    {
+     "id": "w060",
+     "hanzi": "的",
+     "pinyin": "de",
+     "thai": "ของ (คำแสดงความเป็นเจ้าของ)",
+     "reviewed": false,
+     "hskId": "L1-0067"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L03-1",
+     "hanzi": "我有一个哥哥。",
+     "pinyin": "wǒ yǒu yī gè gēge.",
+     "thai": "ฉันมีพี่ชายหนึ่งคน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L03-2",
+     "hanzi": "他是我的朋友。",
+     "pinyin": "tā shì wǒ de péngyou.",
+     "thai": "เขาเป็นเพื่อนของฉัน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L03-3",
+     "hanzi": "我没有妹妹。",
+     "pinyin": "wǒ méiyǒu mèimei.",
+     "thai": "ฉันไม่มีน้องสาว",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L03",
+     "title": "ครอบครัวและเพื่อน",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你有哥哥吗？",
+       "pinyin": "nǐ yǒu gēge ma?",
+       "thai": "คุณมีพี่ชายไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "有，我有一个哥哥和一个姐姐。",
+       "pinyin": "yǒu, wǒ yǒu yī gè gēge hé yī gè jiějie.",
+       "thai": "มี ฉันมีพี่ชายหนึ่งคนและพี่สาวหนึ่งคน",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "你有弟弟吗？",
+       "pinyin": "nǐ yǒu dìdi ma?",
+       "thai": "คุณมีน้องชายไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "没有。",
+       "pinyin": "méiyǒu.",
+       "thai": "ไม่มี",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "title": "วัน เดือน ปี และเวลา",
+   "words": [
+    {
+     "id": "w061",
+     "hanzi": "年",
+     "pinyin": "nián",
+     "thai": "ปี",
+     "reviewed": false,
+     "hskId": "L1-0273"
+    },
+    {
+     "id": "w062",
+     "hanzi": "月",
+     "pinyin": "yuè",
+     "thai": "เดือน",
+     "reviewed": false,
+     "hskId": "L1-0452"
+    },
+    {
+     "id": "w063",
+     "hanzi": "日",
+     "pinyin": "rì",
+     "thai": "วัน (วันที่ ภาษาเขียน)",
+     "reviewed": false,
+     "hskId": "L1-0308"
+    },
+    {
+     "id": "w064",
+     "hanzi": "号",
+     "pinyin": "hào",
+     "thai": "วันที่ (ภาษาพูด)",
+     "reviewed": false,
+     "hskId": "L1-0143"
+    },
+    {
+     "id": "w065",
+     "hanzi": "星期",
+     "pinyin": "xīngqī",
+     "thai": "สัปดาห์ / วันในสัปดาห์",
+     "reviewed": false,
+     "hskId": "L1-0413"
+    },
+    {
+     "id": "w066",
+     "hanzi": "今天",
+     "pinyin": "jīntiān",
+     "thai": "วันนี้",
+     "reviewed": false,
+     "hskId": "L1-0181"
+    },
+    {
+     "id": "w067",
+     "hanzi": "明天",
+     "pinyin": "míngtiān",
+     "thai": "พรุ่งนี้",
+     "reviewed": false,
+     "hskId": "L1-0248"
+    },
+    {
+     "id": "w068",
+     "hanzi": "昨天",
+     "pinyin": "zuótiān",
+     "thai": "เมื่อวาน",
+     "reviewed": false,
+     "hskId": "L1-0495"
+    },
+    {
+     "id": "w069",
+     "hanzi": "后天",
+     "pinyin": "hòutiān",
+     "thai": "มะรืนนี้",
+     "reviewed": false,
+     "hskId": "L1-0149"
+    },
+    {
+     "id": "w070",
+     "hanzi": "前天",
+     "pinyin": "qiántiān",
+     "thai": "เมื่อวานซืน",
+     "reviewed": false,
+     "hskId": "L1-0293"
+    },
+    {
+     "id": "w071",
+     "hanzi": "今年",
+     "pinyin": "jīnnián",
+     "thai": "ปีนี้",
+     "reviewed": false,
+     "hskId": "L1-0180"
+    },
+    {
+     "id": "w072",
+     "hanzi": "明年",
+     "pinyin": "míngnián",
+     "thai": "ปีหน้า",
+     "reviewed": false,
+     "hskId": "L1-0247"
+    },
+    {
+     "id": "w073",
+     "hanzi": "去年",
+     "pinyin": "qùnián",
+     "thai": "ปีที่แล้ว",
+     "reviewed": false,
+     "hskId": "L1-0303"
+    },
+    {
+     "id": "w074",
+     "hanzi": "生日",
+     "pinyin": "shēngrì",
+     "thai": "วันเกิด",
+     "reviewed": false,
+     "hskId": "L1-0331"
+    },
+    {
+     "id": "w075",
+     "hanzi": "现在",
+     "pinyin": "xiànzài",
+     "thai": "ตอนนี้",
+     "reviewed": false,
+     "hskId": "L1-0399"
+    },
+    {
+     "id": "w076",
+     "hanzi": "点",
+     "pinyin": "diǎn",
+     "thai": "นาฬิกา / โมง",
+     "reviewed": false,
+     "hskId": "L1-0076"
+    },
+    {
+     "id": "w077",
+     "hanzi": "分",
+     "pinyin": "fēn",
+     "thai": "นาที",
+     "reviewed": false,
+     "hskId": "L1-0109"
+    },
+    {
+     "id": "w078",
+     "hanzi": "小时",
+     "pinyin": "xiǎoshí",
+     "thai": "ชั่วโมง",
+     "reviewed": false,
+     "hskId": "L1-0405"
+    },
+    {
+     "id": "w079",
+     "hanzi": "时候",
+     "pinyin": "shíhou",
+     "thai": "เวลา / ตอนที่",
+     "reviewed": false,
+     "hskId": "L1-0333"
+    },
+    {
+     "id": "w080",
+     "hanzi": "时间",
+     "pinyin": "shíjiān",
+     "thai": "เวลา",
+     "reviewed": false,
+     "hskId": "L1-0334"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L04-1",
+     "hanzi": "今天几月几号？",
+     "pinyin": "jīntiān jǐ yuè jǐ hào?",
+     "thai": "วันนี้วันที่เท่าไรของเดือนอะไร",
+     "reviewed": false
+    },
+    {
+     "id": "s-L04-2",
+     "hanzi": "明天星期三。",
+     "pinyin": "míngtiān xīngqī sān.",
+     "thai": "พรุ่งนี้วันพุธ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L04-3",
+     "hanzi": "现在三点十分。",
+     "pinyin": "xiànzài sān diǎn shí fēn.",
+     "thai": "ตอนนี้สามนาฬิกาสิบนาที",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L04",
+     "title": "วัน เดือน ปี และเวลา",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "明天是你的生日吗？",
+       "pinyin": "míngtiān shì nǐ de shēngrì ma?",
+       "thai": "พรุ่งนี้เป็นวันเกิดคุณหรือเปล่า",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "不是，后天是我的生日。",
+       "pinyin": "bù shì, hòutiān shì wǒ de shēngrì.",
+       "thai": "ไม่ใช่ มะรืนนี้เป็นวันเกิดฉัน",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "你几点来？",
+       "pinyin": "nǐ jǐ diǎn lái?",
+       "thai": "คุณมากี่โมง",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我七点来。",
+       "pinyin": "wǒ qī diǎn lái.",
+       "thai": "ฉันมาเจ็ดโมง",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "title": "กินและดื่ม",
+   "words": [
+    {
+     "id": "w081",
+     "hanzi": "吃",
+     "pinyin": "chī",
+     "thai": "กิน",
+     "reviewed": false,
+     "hskId": "L1-0046"
+    },
+    {
+     "id": "w082",
+     "hanzi": "喝",
+     "pinyin": "hē",
+     "thai": "ดื่ม",
+     "reviewed": false,
+     "hskId": "L1-0144"
+    },
+    {
+     "id": "w083",
+     "hanzi": "饭",
+     "pinyin": "fàn",
+     "thai": "ข้าว / อาหาร",
+     "reviewed": false,
+     "hskId": "L1-0099"
+    },
+    {
+     "id": "w084",
+     "hanzi": "菜",
+     "pinyin": "cài",
+     "thai": "กับข้าว / ผัก",
+     "reviewed": false,
+     "hskId": "L1-0035"
+    },
+    {
+     "id": "w085",
+     "hanzi": "米饭",
+     "pinyin": "mǐfàn",
+     "thai": "ข้าวสวย",
+     "reviewed": false,
+     "hskId": "L1-0242"
+    },
+    {
+     "id": "w086",
+     "hanzi": "面条儿",
+     "pinyin": "miàntiáor",
+     "thai": "บะหมี่ / เส้น",
+     "reviewed": false,
+     "hskId": "L1-0244"
+    },
+    {
+     "id": "w087",
+     "hanzi": "面包",
+     "pinyin": "miànbāo",
+     "thai": "ขนมปัง",
+     "reviewed": false,
+     "hskId": "L1-0243"
+    },
+    {
+     "id": "w088",
+     "hanzi": "包子",
+     "pinyin": "bāozi",
+     "thai": "ซาลาเปา",
+     "reviewed": false,
+     "hskId": "L1-0016"
+    },
+    {
+     "id": "w089",
+     "hanzi": "鸡蛋",
+     "pinyin": "jīdàn",
+     "thai": "ไข่ไก่",
+     "reviewed": false,
+     "hskId": "L1-0164"
+    },
+    {
+     "id": "w090",
+     "hanzi": "肉",
+     "pinyin": "ròu",
+     "thai": "เนื้อสัตว์",
+     "reviewed": false,
+     "hskId": "L1-0310"
+    },
+    {
+     "id": "w091",
+     "hanzi": "水果",
+     "pinyin": "shuǐguǒ",
+     "thai": "ผลไม้",
+     "reviewed": false,
+     "hskId": "L1-0346"
+    },
+    {
+     "id": "w092",
+     "hanzi": "水",
+     "pinyin": "shuǐ",
+     "thai": "น้ำ",
+     "reviewed": false,
+     "hskId": "L1-0345"
+    },
+    {
+     "id": "w093",
+     "hanzi": "茶",
+     "pinyin": "chá",
+     "thai": "ชา",
+     "reviewed": false,
+     "hskId": "L1-0036"
+    },
+    {
+     "id": "w094",
+     "hanzi": "牛奶",
+     "pinyin": "niúnǎi",
+     "thai": "นมวัว",
+     "reviewed": false,
+     "hskId": "L1-0275"
+    },
+    {
+     "id": "w095",
+     "hanzi": "杯子",
+     "pinyin": "bēizi",
+     "thai": "แก้ว",
+     "reviewed": false,
+     "hskId": "L1-0018"
+    },
+    {
+     "id": "w096",
+     "hanzi": "好吃",
+     "pinyin": "hǎochī",
+     "thai": "อร่อย",
+     "reviewed": false,
+     "hskId": "L1-0139"
+    },
+    {
+     "id": "w097",
+     "hanzi": "饿",
+     "pinyin": "è",
+     "thai": "หิว",
+     "reviewed": false,
+     "hskId": "L1-0096"
+    },
+    {
+     "id": "w098",
+     "hanzi": "渴",
+     "pinyin": "kě",
+     "thai": "กระหายน้ำ",
+     "reviewed": false,
+     "hskId": "L1-0198"
+    },
+    {
+     "id": "w099",
+     "hanzi": "早饭",
+     "pinyin": "zǎofàn",
+     "thai": "อาหารเช้า",
+     "reviewed": false,
+     "hskId": "L1-0458"
+    },
+    {
+     "id": "w100",
+     "hanzi": "晚饭",
+     "pinyin": "wǎnfàn",
+     "thai": "อาหารเย็น",
+     "reviewed": false,
+     "hskId": "L1-0373"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L05-1",
+     "hanzi": "我喝茶，你喝什么？",
+     "pinyin": "wǒ hē chá, nǐ hē shénme?",
+     "thai": "ฉันดื่มชา คุณดื่มอะไร",
+     "reviewed": false
+    },
+    {
+     "id": "s-L05-2",
+     "hanzi": "这个菜很好吃。",
+     "pinyin": "zhège cài hěn hǎochī.",
+     "thai": "กับข้าวนี้อร่อยมาก",
+     "reviewed": false
+    },
+    {
+     "id": "s-L05-3",
+     "hanzi": "我饿了，想吃米饭。",
+     "pinyin": "wǒ è le, xiǎng chī mǐfàn.",
+     "thai": "ฉันหิวแล้ว อยากกินข้าวสวย",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L05",
+     "title": "กินและดื่ม",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你饿吗？",
+       "pinyin": "nǐ è ma?",
+       "thai": "คุณหิวไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我很饿。",
+       "pinyin": "wǒ hěn è.",
+       "thai": "ฉันหิวมาก",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "你想吃什么？",
+       "pinyin": "nǐ xiǎng chī shénme?",
+       "thai": "คุณอยากกินอะไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我想吃面条儿。你呢？",
+       "pinyin": "wǒ xiǎng chī miàntiáor. nǐ ne?",
+       "thai": "ฉันอยากกินบะหมี่ แล้วคุณล่ะ",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "我想吃米饭，也想喝水。",
+       "pinyin": "wǒ xiǎng chī mǐfàn, yě xiǎng hē shuǐ.",
+       "thai": "ฉันอยากกินข้าวสวยและดื่มน้ำด้วย",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "title": "ซื้อของและเงิน",
+   "words": [
+    {
+     "id": "w101",
+     "hanzi": "买",
+     "pinyin": "mǎi",
+     "thai": "ซื้อ",
+     "reviewed": false,
+     "hskId": "L1-0228"
+    },
+    {
+     "id": "w102",
+     "hanzi": "钱",
+     "pinyin": "qián",
+     "thai": "เงิน",
+     "reviewed": false,
+     "hskId": "L1-0294"
+    },
+    {
+     "id": "w103",
+     "hanzi": "块",
+     "pinyin": "kuài",
+     "thai": "หยวน (ภาษาพูด)",
+     "reviewed": false,
+     "hskId": "L1-0203"
+    },
+    {
+     "id": "w104",
+     "hanzi": "元",
+     "pinyin": "yuán",
+     "thai": "หยวน (ภาษาเขียน)",
+     "reviewed": false,
+     "hskId": "L1-0450"
+    },
+    {
+     "id": "w105",
+     "hanzi": "毛",
+     "pinyin": "máo",
+     "thai": "เหมา (หนึ่งในสิบของหยวน)",
+     "reviewed": false,
+     "hskId": "L1-0231"
+    },
+    {
+     "id": "w106",
+     "hanzi": "贵",
+     "pinyin": "guì",
+     "thai": "แพง",
+     "reviewed": false,
+     "hskId": "L1-0127"
+    },
+    {
+     "id": "w107",
+     "hanzi": "商店",
+     "pinyin": "shāngdiàn",
+     "thai": "ร้านค้า",
+     "reviewed": false,
+     "hskId": "L1-0314"
+    },
+    {
+     "id": "w108",
+     "hanzi": "商场",
+     "pinyin": "shāngchǎng",
+     "thai": "ห้างสรรพสินค้า",
+     "reviewed": false,
+     "hskId": "L1-0313"
+    },
+    {
+     "id": "w109",
+     "hanzi": "东西",
+     "pinyin": "dōngxi",
+     "thai": "ของ / สิ่งของ",
+     "reviewed": false,
+     "hskId": "L1-0086"
+    },
+    {
+     "id": "w110",
+     "hanzi": "衣服",
+     "pinyin": "yīfu",
+     "thai": "เสื้อผ้า",
+     "reviewed": false,
+     "hskId": "L1-0428"
+    },
+    {
+     "id": "w111",
+     "hanzi": "穿",
+     "pinyin": "chuān",
+     "thai": "สวมใส่",
+     "reviewed": false,
+     "hskId": "L1-0051"
+    },
+    {
+     "id": "w112",
+     "hanzi": "书店",
+     "pinyin": "shūdiàn",
+     "thai": "ร้านหนังสือ",
+     "reviewed": false,
+     "hskId": "L1-0343"
+    },
+    {
+     "id": "w113",
+     "hanzi": "手机",
+     "pinyin": "shǒujī",
+     "thai": "โทรศัพท์มือถือ",
+     "reviewed": false,
+     "hskId": "L1-0340"
+    },
+    {
+     "id": "w114",
+     "hanzi": "钱包",
+     "pinyin": "qiánbāo",
+     "thai": "กระเป๋าสตางค์",
+     "reviewed": false,
+     "hskId": "L1-0295"
+    },
+    {
+     "id": "w115",
+     "hanzi": "杯",
+     "pinyin": "bēi",
+     "thai": "ลักษณนามของแก้ว",
+     "reviewed": false,
+     "hskId": "L1-0017"
+    },
+    {
+     "id": "w116",
+     "hanzi": "要",
+     "pinyin": "yào",
+     "thai": "ต้องการ / จะ",
+     "reviewed": false,
+     "hskId": "L1-0423"
+    },
+    {
+     "id": "w117",
+     "hanzi": "太",
+     "pinyin": "tài",
+     "thai": "เกินไป / มาก",
+     "reviewed": false,
+     "hskId": "L1-0358"
+    },
+    {
+     "id": "w118",
+     "hanzi": "少",
+     "pinyin": "shǎo",
+     "thai": "น้อย",
+     "reviewed": false,
+     "hskId": "L1-0324"
+    },
+    {
+     "id": "w119",
+     "hanzi": "一点儿",
+     "pinyin": "yīdiǎnr",
+     "thai": "นิดหน่อย",
+     "reviewed": false,
+     "hskId": "L1-0437"
+    },
+    {
+     "id": "w120",
+     "hanzi": "一些",
+     "pinyin": "yīxiē",
+     "thai": "บ้าง / ไม่กี่",
+     "reviewed": false,
+     "hskId": "L1-0439"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L06-1",
+     "hanzi": "这个多少钱？",
+     "pinyin": "zhège duōshao qián?",
+     "thai": "อันนี้เท่าไร",
+     "reviewed": false
+    },
+    {
+     "id": "s-L06-2",
+     "hanzi": "太贵了，我不买。",
+     "pinyin": "tài guì le, wǒ bù mǎi.",
+     "thai": "แพงเกินไป ฉันไม่ซื้อ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L06-3",
+     "hanzi": "我要两个杯子。",
+     "pinyin": "wǒ yào liǎng gè bēizi.",
+     "thai": "ฉันเอาแก้วสองใบ",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L06",
+     "title": "ซื้อของและเงิน",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你好，你要什么？",
+       "pinyin": "nǐ hǎo, nǐ yào shénme?",
+       "thai": "สวัสดี คุณต้องการอะไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我想买衣服。",
+       "pinyin": "wǒ xiǎng mǎi yīfu.",
+       "thai": "ฉันอยากซื้อเสื้อผ้า",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "这个五十块。",
+       "pinyin": "zhège wǔshí kuài.",
+       "thai": "อันนี้ห้าสิบหยวน",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "太贵了！",
+       "pinyin": "tài guì le!",
+       "thai": "แพงเกินไป",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "那这个三十块。",
+       "pinyin": "nà zhège sānshí kuài.",
+       "thai": "งั้นอันนี้สามสิบหยวน",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "好，我要这个。",
+       "pinyin": "hǎo, wǒ yào zhège.",
+       "thai": "ได้ ฉันเอาอันนี้",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "title": "ที่อยู่และทิศทาง",
+   "words": [
+    {
+     "id": "w121",
+     "hanzi": "东边",
+     "pinyin": "dōngbian",
+     "thai": "ด้านตะวันออก",
+     "reviewed": false,
+     "hskId": "L1-0085"
+    },
+    {
+     "id": "w122",
+     "hanzi": "南边",
+     "pinyin": "nánbian",
+     "thai": "ด้านใต้",
+     "reviewed": false,
+     "hskId": "L1-0267"
+    },
+    {
+     "id": "w123",
+     "hanzi": "西边",
+     "pinyin": "xībian",
+     "thai": "ด้านตะวันตก",
+     "reviewed": false,
+     "hskId": "L1-0385"
+    },
+    {
+     "id": "w124",
+     "hanzi": "北边",
+     "pinyin": "běibian",
+     "thai": "ด้านเหนือ",
+     "reviewed": false,
+     "hskId": "L1-0020"
+    },
+    {
+     "id": "w125",
+     "hanzi": "左边",
+     "pinyin": "zuǒbian",
+     "thai": "ด้านซ้าย",
+     "reviewed": false,
+     "hskId": "L1-0497"
+    },
+    {
+     "id": "w126",
+     "hanzi": "右边",
+     "pinyin": "yòubian",
+     "thai": "ด้านขวา",
+     "reviewed": false,
+     "hskId": "L1-0448"
+    },
+    {
+     "id": "w127",
+     "hanzi": "前边",
+     "pinyin": "qiánbian",
+     "thai": "ด้านหน้า",
+     "reviewed": false,
+     "hskId": "L1-0292"
+    },
+    {
+     "id": "w128",
+     "hanzi": "后边",
+     "pinyin": "hòubian",
+     "thai": "ด้านหลัง",
+     "reviewed": false,
+     "hskId": "L1-0148"
+    },
+    {
+     "id": "w129",
+     "hanzi": "上边",
+     "pinyin": "shàngbian",
+     "thai": "ด้านบน",
+     "reviewed": false,
+     "hskId": "L1-0317"
+    },
+    {
+     "id": "w130",
+     "hanzi": "下边",
+     "pinyin": "xiàbian",
+     "thai": "ด้านล่าง",
+     "reviewed": false,
+     "hskId": "L1-0391"
+    },
+    {
+     "id": "w131",
+     "hanzi": "里边",
+     "pinyin": "lǐbian",
+     "thai": "ด้านใน",
+     "reviewed": false,
+     "hskId": "L1-0214"
+    },
+    {
+     "id": "w132",
+     "hanzi": "外边",
+     "pinyin": "wàibian",
+     "thai": "ด้านนอก",
+     "reviewed": false,
+     "hskId": "L1-0368"
+    },
+    {
+     "id": "w133",
+     "hanzi": "旁边",
+     "pinyin": "pángbiān",
+     "thai": "ข้างๆ",
+     "reviewed": false,
+     "hskId": "L1-0282"
+    },
+    {
+     "id": "w134",
+     "hanzi": "中间",
+     "pinyin": "zhōngjiān",
+     "thai": "ตรงกลาง",
+     "reviewed": false,
+     "hskId": "L1-0478"
+    },
+    {
+     "id": "w135",
+     "hanzi": "哪儿",
+     "pinyin": "nǎr",
+     "thai": "ที่ไหน",
+     "reviewed": false,
+     "hskId": "L1-0252"
+    },
+    {
+     "id": "w136",
+     "hanzi": "这儿",
+     "pinyin": "zhèr",
+     "thai": "ที่นี่",
+     "reviewed": false,
+     "hskId": "L1-0467"
+    },
+    {
+     "id": "w137",
+     "hanzi": "那儿",
+     "pinyin": "nàr",
+     "thai": "ที่นั่น",
+     "reviewed": false,
+     "hskId": "L1-0257"
+    },
+    {
+     "id": "w138",
+     "hanzi": "在",
+     "pinyin": "zài",
+     "thai": "อยู่ที่",
+     "reviewed": false,
+     "hskId": "L1-0455"
+    },
+    {
+     "id": "w139",
+     "hanzi": "地方",
+     "pinyin": "dìfang",
+     "thai": "สถานที่",
+     "reviewed": false,
+     "hskId": "L1-0071"
+    },
+    {
+     "id": "w140",
+     "hanzi": "地图",
+     "pinyin": "dìtú",
+     "thai": "แผนที่",
+     "reviewed": false,
+     "hskId": "L1-0073"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L07-1",
+     "hanzi": "我家在学校旁边。",
+     "pinyin": "wǒ jiā zài xuéxiào pángbiān.",
+     "thai": "บ้านฉันอยู่ข้างโรงเรียน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L07-2",
+     "hanzi": "洗手间在哪儿？",
+     "pinyin": "xǐshǒujiān zài nǎr?",
+     "thai": "ห้องน้ำอยู่ที่ไหน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L07-3",
+     "hanzi": "书店在医院的后边。",
+     "pinyin": "shūdiàn zài yīyuàn de hòubian.",
+     "thai": "ร้านหนังสืออยู่ด้านหลังโรงพยาบาล",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L07",
+     "title": "ที่อยู่และทิศทาง",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "请问，医院在哪儿？",
+       "pinyin": "qǐngwèn, yīyuàn zài nǎr?",
+       "thai": "ขอถามหน่อย โรงพยาบาลอยู่ที่ไหน",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "在前边，学校的旁边。",
+       "pinyin": "zài qiánbian, xuéxiào de pángbiān.",
+       "thai": "อยู่ด้านหน้า ข้างโรงเรียน",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "谢谢！",
+       "pinyin": "xièxie!",
+       "thai": "ขอบคุณ",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "不客气。",
+       "pinyin": "bù kèqì.",
+       "thai": "ไม่ต้องเกรงใจ",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "title": "การเดินทาง",
+   "words": [
+    {
+     "id": "w141",
+     "hanzi": "去",
+     "pinyin": "qù",
+     "thai": "ไป",
+     "reviewed": false,
+     "hskId": "L1-0302"
+    },
+    {
+     "id": "w142",
+     "hanzi": "来",
+     "pinyin": "lái",
+     "thai": "มา",
+     "reviewed": false,
+     "hskId": "L1-0205"
+    },
+    {
+     "id": "w143",
+     "hanzi": "回",
+     "pinyin": "huí",
+     "thai": "กลับ",
+     "reviewed": false,
+     "hskId": "L1-0154"
+    },
+    {
+     "id": "w144",
+     "hanzi": "走",
+     "pinyin": "zǒu",
+     "thai": "เดิน / ไป",
+     "reviewed": false,
+     "hskId": "L1-0490"
+    },
+    {
+     "id": "w145",
+     "hanzi": "坐",
+     "pinyin": "zuò",
+     "thai": "นั่ง (โดยสาร)",
+     "reviewed": false,
+     "hskId": "L1-0498"
+    },
+    {
+     "id": "w146",
+     "hanzi": "开车",
+     "pinyin": "kāichē",
+     "thai": "ขับรถ",
+     "reviewed": false,
+     "hskId": "L1-0189"
+    },
+    {
+     "id": "w147",
+     "hanzi": "车",
+     "pinyin": "chē",
+     "thai": "รถ",
+     "reviewed": false,
+     "hskId": "L1-0042"
+    },
+    {
+     "id": "w148",
+     "hanzi": "汽车",
+     "pinyin": "qìchē",
+     "thai": "รถยนต์",
+     "reviewed": false,
+     "hskId": "L1-0290"
+    },
+    {
+     "id": "w149",
+     "hanzi": "火车",
+     "pinyin": "huǒchē",
+     "thai": "รถไฟ",
+     "reviewed": false,
+     "hskId": "L1-0161"
+    },
+    {
+     "id": "w150",
+     "hanzi": "飞机",
+     "pinyin": "fēijī",
+     "thai": "เครื่องบิน",
+     "reviewed": false,
+     "hskId": "L1-0107"
+    },
+    {
+     "id": "w151",
+     "hanzi": "车站",
+     "pinyin": "chēzhàn",
+     "thai": "สถานีรถ",
+     "reviewed": false,
+     "hskId": "L1-0045"
+    },
+    {
+     "id": "w152",
+     "hanzi": "机场",
+     "pinyin": "jīchǎng",
+     "thai": "สนามบิน",
+     "reviewed": false,
+     "hskId": "L1-0162"
+    },
+    {
+     "id": "w153",
+     "hanzi": "机票",
+     "pinyin": "jīpiào",
+     "thai": "ตั๋วเครื่องบิน",
+     "reviewed": false,
+     "hskId": "L1-0163"
+    },
+    {
+     "id": "w154",
+     "hanzi": "车票",
+     "pinyin": "chēpiào",
+     "thai": "ตั๋วรถ",
+     "reviewed": false,
+     "hskId": "L1-0043"
+    },
+    {
+     "id": "w155",
+     "hanzi": "打车",
+     "pinyin": "dǎchē",
+     "thai": "เรียกแท็กซี่",
+     "reviewed": false,
+     "hskId": "L1-0057"
+    },
+    {
+     "id": "w156",
+     "hanzi": "路",
+     "pinyin": "lù",
+     "thai": "ถนน / เส้นทาง",
+     "reviewed": false,
+     "hskId": "L1-0221"
+    },
+    {
+     "id": "w157",
+     "hanzi": "路口",
+     "pinyin": "lùkǒu",
+     "thai": "ทางแยก",
+     "reviewed": false,
+     "hskId": "L1-0222"
+    },
+    {
+     "id": "w158",
+     "hanzi": "到",
+     "pinyin": "dào",
+     "thai": "ถึง",
+     "reviewed": false,
+     "hskId": "L1-0064"
+    },
+    {
+     "id": "w159",
+     "hanzi": "从",
+     "pinyin": "cóng",
+     "thai": "จาก",
+     "reviewed": false,
+     "hskId": "L1-0054"
+    },
+    {
+     "id": "w160",
+     "hanzi": "远",
+     "pinyin": "yuǎn",
+     "thai": "ไกล",
+     "reviewed": false,
+     "hskId": "L1-0451"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L08-1",
+     "hanzi": "我坐火车去北京。",
+     "pinyin": "wǒ zuò huǒchē qù Běijīng.",
+     "thai": "ฉันนั่งรถไฟไปปักกิ่ง",
+     "reviewed": false
+    },
+    {
+     "id": "s-L08-2",
+     "hanzi": "他开车来学校。",
+     "pinyin": "tā kāichē lái xuéxiào.",
+     "thai": "เขาขับรถมาโรงเรียน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L08-3",
+     "hanzi": "机场很远，我们打车去。",
+     "pinyin": "jīchǎng hěn yuǎn, wǒmen dǎchē qù.",
+     "thai": "สนามบินไกล เราเรียกแท็กซี่ไป",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L08",
+     "title": "การเดินทาง",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你怎么去机场？",
+       "pinyin": "nǐ zěnme qù jīchǎng?",
+       "thai": "คุณไปสนามบินอย่างไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我打车去。",
+       "pinyin": "wǒ dǎchē qù.",
+       "thai": "ฉันเรียกแท็กซี่ไป",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "远吗？",
+       "pinyin": "yuǎn ma?",
+       "thai": "ไกลไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "很远。你的机票呢？",
+       "pinyin": "hěn yuǎn. nǐ de jīpiào ne?",
+       "thai": "ไกลมาก ตั๋วเครื่องบินของคุณล่ะ",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "在这儿。",
+       "pinyin": "zài zhèr.",
+       "thai": "อยู่ตรงนี้",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "title": "โรงเรียนและการเรียน",
+   "words": [
+    {
+     "id": "w161",
+     "hanzi": "学校",
+     "pinyin": "xuéxiào",
+     "thai": "โรงเรียน",
+     "reviewed": false,
+     "hskId": "L1-0421"
+    },
+    {
+     "id": "w162",
+     "hanzi": "学生",
+     "pinyin": "xuéshēng",
+     "thai": "นักเรียน",
+     "reviewed": false,
+     "hskId": "L1-0419"
+    },
+    {
+     "id": "w163",
+     "hanzi": "老师",
+     "pinyin": "lǎoshī",
+     "thai": "ครู",
+     "reviewed": false,
+     "hskId": "L1-0209"
+    },
+    {
+     "id": "w164",
+     "hanzi": "同学",
+     "pinyin": "tóngxué",
+     "thai": "เพื่อนร่วมชั้น",
+     "reviewed": false,
+     "hskId": "L1-0365"
+    },
+    {
+     "id": "w165",
+     "hanzi": "学习",
+     "pinyin": "xuéxí",
+     "thai": "เรียน / ศึกษา",
+     "reviewed": false,
+     "hskId": "L1-0420"
+    },
+    {
+     "id": "w166",
+     "hanzi": "教",
+     "pinyin": "jiāo",
+     "thai": "สอน",
+     "reviewed": false,
+     "hskId": "L1-0175"
+    },
+    {
+     "id": "w167",
+     "hanzi": "课",
+     "pinyin": "kè",
+     "thai": "บทเรียน / คาบเรียน",
+     "reviewed": false,
+     "hskId": "L1-0199"
+    },
+    {
+     "id": "w168",
+     "hanzi": "上课",
+     "pinyin": "shàngkè",
+     "thai": "เข้าเรียน",
+     "reviewed": false,
+     "hskId": "L1-0320"
+    },
+    {
+     "id": "w169",
+     "hanzi": "下课",
+     "pinyin": "xiàkè",
+     "thai": "เลิกเรียน",
+     "reviewed": false,
+     "hskId": "L1-0394"
+    },
+    {
+     "id": "w170",
+     "hanzi": "课本",
+     "pinyin": "kèběn",
+     "thai": "หนังสือเรียน",
+     "reviewed": false,
+     "hskId": "L1-0200"
+    },
+    {
+     "id": "w171",
+     "hanzi": "读书",
+     "pinyin": "dúshū",
+     "thai": "อ่านหนังสือ",
+     "reviewed": false,
+     "hskId": "L1-0091"
+    },
+    {
+     "id": "w172",
+     "hanzi": "写",
+     "pinyin": "xiě",
+     "thai": "เขียน",
+     "reviewed": false,
+     "hskId": "L1-0409"
+    },
+    {
+     "id": "w173",
+     "hanzi": "汉语",
+     "pinyin": "Hànyǔ",
+     "thai": "ภาษาจีน",
+     "reviewed": false,
+     "hskId": "L1-0136"
+    },
+    {
+     "id": "w174",
+     "hanzi": "汉字",
+     "pinyin": "Hànzì",
+     "thai": "ตัวอักษรจีน",
+     "reviewed": false,
+     "hskId": "L1-0137"
+    },
+    {
+     "id": "w175",
+     "hanzi": "中文",
+     "pinyin": "Zhōngwén",
+     "thai": "ภาษาจีน (ชื่อทั่วไป)",
+     "reviewed": false,
+     "hskId": "L1-0479"
+    },
+    {
+     "id": "w176",
+     "hanzi": "考试",
+     "pinyin": "kǎoshì",
+     "thai": "สอบ",
+     "reviewed": false,
+     "hskId": "L1-0197"
+    },
+    {
+     "id": "w177",
+     "hanzi": "大学",
+     "pinyin": "dàxué",
+     "thai": "มหาวิทยาลัย",
+     "reviewed": false,
+     "hskId": "L1-0062"
+    },
+    {
+     "id": "w178",
+     "hanzi": "图书馆",
+     "pinyin": "túshūguǎn",
+     "thai": "ห้องสมุด",
+     "reviewed": false,
+     "hskId": "L1-0366"
+    },
+    {
+     "id": "w179",
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "thai": "ถาม",
+     "reviewed": false,
+     "hskId": "L1-0379"
+    },
+    {
+     "id": "w180",
+     "hanzi": "回答",
+     "pinyin": "huídá",
+     "thai": "ตอบ",
+     "reviewed": false,
+     "hskId": "L1-0155"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L09-1",
+     "hanzi": "我是学生，我学习汉语。",
+     "pinyin": "wǒ shì xuésheng, wǒ xuéxí Hànyǔ.",
+     "thai": "ฉันเป็นนักเรียน ฉันเรียนภาษาจีน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L09-2",
+     "hanzi": "老师问，我回答。",
+     "pinyin": "lǎoshī wèn, wǒ huídá.",
+     "thai": "ครูถาม ฉันตอบ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L09-3",
+     "hanzi": "明天我们考试。",
+     "pinyin": "míngtiān wǒmen kǎoshì.",
+     "thai": "พรุ่งนี้พวกเราสอบ",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L09",
+     "title": "โรงเรียนและการเรียน",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你在哪儿学习汉语？",
+       "pinyin": "nǐ zài nǎr xuéxí Hànyǔ?",
+       "thai": "คุณเรียนภาษาจีนที่ไหน",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我在大学学习汉语。",
+       "pinyin": "wǒ zài dàxué xuéxí Hànyǔ.",
+       "thai": "ฉันเรียนภาษาจีนที่มหาวิทยาลัย",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "你们的老师好吗？",
+       "pinyin": "nǐmen de lǎoshī hǎo ma?",
+       "thai": "ครูของพวกคุณดีไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "老师很好，我们都喜欢。",
+       "pinyin": "lǎoshī hěn hǎo, wǒmen dōu xǐhuan.",
+       "thai": "ครูดีมาก พวกเราชอบทุกคน",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "title": "บ้านและสถานที่",
+   "words": [
+    {
+     "id": "w181",
+     "hanzi": "房间",
+     "pinyin": "fángjiān",
+     "thai": "ห้อง",
+     "reviewed": false,
+     "hskId": "L1-0101"
+    },
+    {
+     "id": "w182",
+     "hanzi": "房子",
+     "pinyin": "fángzi",
+     "thai": "บ้าน / อาคาร",
+     "reviewed": false,
+     "hskId": "L1-0102"
+    },
+    {
+     "id": "w183",
+     "hanzi": "床",
+     "pinyin": "chuáng",
+     "thai": "เตียง",
+     "reviewed": false,
+     "hskId": "L1-0052"
+    },
+    {
+     "id": "w184",
+     "hanzi": "桌子",
+     "pinyin": "zhuōzi",
+     "thai": "โต๊ะ",
+     "reviewed": false,
+     "hskId": "L1-0487"
+    },
+    {
+     "id": "w185",
+     "hanzi": "门",
+     "pinyin": "mén",
+     "thai": "ประตู",
+     "reviewed": false,
+     "hskId": "L1-0238"
+    },
+    {
+     "id": "w186",
+     "hanzi": "门口",
+     "pinyin": "ménkǒu",
+     "thai": "หน้าประตู",
+     "reviewed": false,
+     "hskId": "L1-0239"
+    },
+    {
+     "id": "w187",
+     "hanzi": "楼",
+     "pinyin": "lóu",
+     "thai": "ตึก / ชั้น",
+     "reviewed": false,
+     "hskId": "L1-0218"
+    },
+    {
+     "id": "w188",
+     "hanzi": "楼上",
+     "pinyin": "lóu shàng",
+     "thai": "ชั้นบน",
+     "reviewed": false,
+     "hskId": "L1-0219"
+    },
+    {
+     "id": "w189",
+     "hanzi": "楼下",
+     "pinyin": "lóu xià",
+     "thai": "ชั้นล่าง",
+     "reviewed": false,
+     "hskId": "L1-0220"
+    },
+    {
+     "id": "w190",
+     "hanzi": "电视",
+     "pinyin": "diànshì",
+     "thai": "โทรทัศน์",
+     "reviewed": false,
+     "hskId": "L1-0080"
+    },
+    {
+     "id": "w191",
+     "hanzi": "电脑",
+     "pinyin": "diànnǎo",
+     "thai": "คอมพิวเตอร์",
+     "reviewed": false,
+     "hskId": "L1-0079"
+    },
+    {
+     "id": "w192",
+     "hanzi": "电话",
+     "pinyin": "diànhuà",
+     "thai": "โทรศัพท์",
+     "reviewed": false,
+     "hskId": "L1-0078"
+    },
+    {
+     "id": "w193",
+     "hanzi": "电影院",
+     "pinyin": "diànyǐngyuàn",
+     "thai": "โรงภาพยนตร์",
+     "reviewed": false,
+     "hskId": "L1-0083"
+    },
+    {
+     "id": "w194",
+     "hanzi": "医院",
+     "pinyin": "yīyuàn",
+     "thai": "โรงพยาบาล",
+     "reviewed": false,
+     "hskId": "L1-0430"
+    },
+    {
+     "id": "w195",
+     "hanzi": "饭店",
+     "pinyin": "fàndiàn",
+     "thai": "ร้านอาหาร / โรงแรม",
+     "reviewed": false,
+     "hskId": "L1-0100"
+    },
+    {
+     "id": "w196",
+     "hanzi": "洗手间",
+     "pinyin": "xǐshǒujiān",
+     "thai": "ห้องน้ำ",
+     "reviewed": false,
+     "hskId": "L1-0387"
+    },
+    {
+     "id": "w197",
+     "hanzi": "住",
+     "pinyin": "zhù",
+     "thai": "อาศัยอยู่ / พัก",
+     "reviewed": false,
+     "hskId": "L1-0485"
+    },
+    {
+     "id": "w198",
+     "hanzi": "北京",
+     "pinyin": "Běijīng",
+     "thai": "ปักกิ่ง",
+     "reviewed": false,
+     "hskId": "L1-0021"
+    },
+    {
+     "id": "w199",
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "thai": "ประเทศจีน",
+     "reviewed": false,
+     "hskId": "L1-0477"
+    },
+    {
+     "id": "w200",
+     "hanzi": "外国",
+     "pinyin": "wàiguó",
+     "thai": "ต่างประเทศ",
+     "reviewed": false,
+     "hskId": "L1-0369"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L10-1",
+     "hanzi": "我住在北京。",
+     "pinyin": "wǒ zhù zài Běijīng.",
+     "thai": "ฉันอาศัยอยู่ที่ปักกิ่ง",
+     "reviewed": false
+    },
+    {
+     "id": "s-L10-2",
+     "hanzi": "我的房间有床和桌子。",
+     "pinyin": "wǒ de fángjiān yǒu chuáng hé zhuōzi.",
+     "thai": "ห้องของฉันมีเตียงและโต๊ะ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L10-3",
+     "hanzi": "电视在楼下，电脑在楼上。",
+     "pinyin": "diànshì zài lóuxià, diànnǎo zài lóushàng.",
+     "thai": "โทรทัศน์อยู่ชั้นล่าง คอมพิวเตอร์อยู่ชั้นบน",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L10",
+     "title": "บ้านและสถานที่",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你家在哪儿？",
+       "pinyin": "nǐ jiā zài nǎr?",
+       "thai": "บ้านคุณอยู่ที่ไหน",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我家在医院旁边。",
+       "pinyin": "wǒ jiā zài yīyuàn pángbiān.",
+       "thai": "บ้านฉันอยู่ข้างโรงพยาบาล",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "房子大吗？",
+       "pinyin": "fángzi dà ma?",
+       "thai": "บ้านใหญ่ไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "不大，很干净。",
+       "pinyin": "bù dà, hěn gānjìng.",
+       "thai": "ไม่ใหญ่ แต่สะอาดมาก",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "title": "งานและการช่วยเหลือ",
+   "words": [
+    {
+     "id": "w201",
+     "hanzi": "工作",
+     "pinyin": "gōngzuò",
+     "thai": "ทำงาน / งาน",
+     "reviewed": false,
+     "hskId": "L1-0124"
+    },
+    {
+     "id": "w202",
+     "hanzi": "工人",
+     "pinyin": "gōngrén",
+     "thai": "คนงาน",
+     "reviewed": false,
+     "hskId": "L1-0123"
+    },
+    {
+     "id": "w203",
+     "hanzi": "医生",
+     "pinyin": "yīshēng",
+     "thai": "แพทย์",
+     "reviewed": false,
+     "hskId": "L1-0429"
+    },
+    {
+     "id": "w204",
+     "hanzi": "先生",
+     "pinyin": "xiānsheng",
+     "thai": "คุณ (ผู้ชาย) / สามี",
+     "reviewed": false,
+     "hskId": "L1-0398"
+    },
+    {
+     "id": "w205",
+     "hanzi": "小姐",
+     "pinyin": "xiǎojiě",
+     "thai": "คุณ (ผู้หญิง) / มิส",
+     "reviewed": false,
+     "hskId": "L1-0403"
+    },
+    {
+     "id": "w206",
+     "hanzi": "上班",
+     "pinyin": "shàngbān",
+     "thai": "ไปทำงาน",
+     "reviewed": false,
+     "hskId": "L1-0316"
+    },
+    {
+     "id": "w207",
+     "hanzi": "下班",
+     "pinyin": "xiàbān",
+     "thai": "เลิกงาน",
+     "reviewed": false,
+     "hskId": "L1-0390"
+    },
+    {
+     "id": "w208",
+     "hanzi": "忙",
+     "pinyin": "máng",
+     "thai": "ยุ่ง",
+     "reviewed": false,
+     "hskId": "L1-0230"
+    },
+    {
+     "id": "w209",
+     "hanzi": "累",
+     "pinyin": "lèi",
+     "thai": "เหนื่อย",
+     "reviewed": false,
+     "hskId": "L1-0211"
+    },
+    {
+     "id": "w210",
+     "hanzi": "休息",
+     "pinyin": "xiūxi",
+     "thai": "พัก",
+     "reviewed": false,
+     "hskId": "L1-0417"
+    },
+    {
+     "id": "w211",
+     "hanzi": "开会",
+     "pinyin": "kāihuì",
+     "thai": "ประชุม",
+     "reviewed": false,
+     "hskId": "L1-0190"
+    },
+    {
+     "id": "w212",
+     "hanzi": "帮忙",
+     "pinyin": "bāngmáng",
+     "thai": "ช่วย",
+     "reviewed": false,
+     "hskId": "L1-0014"
+    },
+    {
+     "id": "w213",
+     "hanzi": "做",
+     "pinyin": "zuò",
+     "thai": "ทำ",
+     "reviewed": false,
+     "hskId": "L1-0500"
+    },
+    {
+     "id": "w214",
+     "hanzi": "干什么",
+     "pinyin": "gàn shénme",
+     "thai": "ทำอะไร",
+     "reviewed": false,
+     "hskId": "L1-0114"
+    },
+    {
+     "id": "w215",
+     "hanzi": "等",
+     "pinyin": "děng",
+     "thai": "รอ",
+     "reviewed": false,
+     "hskId": "L1-0068"
+    },
+    {
+     "id": "w216",
+     "hanzi": "找",
+     "pinyin": "zhǎo",
+     "thai": "หา",
+     "reviewed": false,
+     "hskId": "L1-0462"
+    },
+    {
+     "id": "w217",
+     "hanzi": "认识",
+     "pinyin": "rènshi",
+     "thai": "รู้จัก",
+     "reviewed": false,
+     "hskId": "L1-0306"
+    },
+    {
+     "id": "w218",
+     "hanzi": "介绍",
+     "pinyin": "jièshào",
+     "thai": "แนะนำ",
+     "reviewed": false,
+     "hskId": "L1-0179"
+    },
+    {
+     "id": "w219",
+     "hanzi": "知道",
+     "pinyin": "zhīdào",
+     "thai": "รู้",
+     "reviewed": false,
+     "hskId": "L1-0474"
+    },
+    {
+     "id": "w220",
+     "hanzi": "告诉",
+     "pinyin": "gàosu",
+     "thai": "บอก",
+     "reviewed": false,
+     "hskId": "L1-0117"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L11-1",
+     "hanzi": "我是医生，我在医院工作。",
+     "pinyin": "wǒ shì yīshēng, wǒ zài yīyuàn gōngzuò.",
+     "thai": "ฉันเป็นแพทย์ ทำงานที่โรงพยาบาล",
+     "reviewed": false
+    },
+    {
+     "id": "s-L11-2",
+     "hanzi": "他今天很忙，不能休息。",
+     "pinyin": "tā jīntiān hěn máng, bù néng xiūxi.",
+     "thai": "วันนี้เขายุ่งมาก พักไม่ได้",
+     "reviewed": false
+    },
+    {
+     "id": "s-L11-3",
+     "hanzi": "我想认识你。",
+     "pinyin": "wǒ xiǎng rènshi nǐ.",
+     "thai": "ฉันอยากรู้จักคุณ",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L11",
+     "title": "งานและการช่วยเหลือ",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你做什么工作？",
+       "pinyin": "nǐ zuò shénme gōngzuò?",
+       "thai": "คุณทำงานอะไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我是老师。你呢？",
+       "pinyin": "wǒ shì lǎoshī. nǐ ne?",
+       "thai": "ฉันเป็นครู แล้วคุณล่ะ",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "我是医生。",
+       "pinyin": "wǒ shì yīshēng.",
+       "thai": "ฉันเป็นแพทย์",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "你忙吗？",
+       "pinyin": "nǐ máng ma?",
+       "thai": "คุณยุ่งไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "很忙，也很累。",
+       "pinyin": "hěn máng, yě hěn lèi.",
+       "thai": "ยุ่งมากและเหนื่อยด้วย",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "title": "อากาศ สุขภาพ และความรู้สึก",
+   "words": [
+    {
+     "id": "w221",
+     "hanzi": "天气",
+     "pinyin": "tiānqì",
+     "thai": "อากาศ",
+     "reviewed": false,
+     "hskId": "L1-0360"
+    },
+    {
+     "id": "w222",
+     "hanzi": "热",
+     "pinyin": "rè",
+     "thai": "ร้อน",
+     "reviewed": false,
+     "hskId": "L1-0304"
+    },
+    {
+     "id": "w223",
+     "hanzi": "冷",
+     "pinyin": "lěng",
+     "thai": "หนาว",
+     "reviewed": false,
+     "hskId": "L1-0212"
+    },
+    {
+     "id": "w224",
+     "hanzi": "雨",
+     "pinyin": "yǔ",
+     "thai": "ฝน",
+     "reviewed": false,
+     "hskId": "L1-0449"
+    },
+    {
+     "id": "w225",
+     "hanzi": "下雨",
+     "pinyin": "xià yǔ",
+     "thai": "ฝนตก",
+     "reviewed": false,
+     "hskId": "L1-0396"
+    },
+    {
+     "id": "w226",
+     "hanzi": "风",
+     "pinyin": "fēng",
+     "thai": "ลม",
+     "reviewed": false,
+     "hskId": "L1-0110"
+    },
+    {
+     "id": "w227",
+     "hanzi": "生病",
+     "pinyin": "shēngbìng",
+     "thai": "ป่วย",
+     "reviewed": false,
+     "hskId": "L1-0329"
+    },
+    {
+     "id": "w228",
+     "hanzi": "病",
+     "pinyin": "bìng",
+     "thai": "ความเจ็บป่วย / โรค",
+     "reviewed": false,
+     "hskId": "L1-0028"
+    },
+    {
+     "id": "w229",
+     "hanzi": "看病",
+     "pinyin": "kànbìng",
+     "thai": "ไปหาหมอ",
+     "reviewed": false,
+     "hskId": "L1-0193"
+    },
+    {
+     "id": "w230",
+     "hanzi": "身体",
+     "pinyin": "shēntǐ",
+     "thai": "ร่างกาย",
+     "reviewed": false,
+     "hskId": "L1-0327"
+    },
+    {
+     "id": "w231",
+     "hanzi": "想",
+     "pinyin": "xiǎng",
+     "thai": "อยาก / คิดถึง / คิด",
+     "reviewed": false,
+     "hskId": "L1-0400"
+    },
+    {
+     "id": "w232",
+     "hanzi": "干净",
+     "pinyin": "gānjìng",
+     "thai": "สะอาด",
+     "reviewed": false,
+     "hskId": "L1-0112"
+    },
+    {
+     "id": "w233",
+     "hanzi": "高兴",
+     "pinyin": "gāoxìng",
+     "thai": "ดีใจ",
+     "reviewed": false,
+     "hskId": "L1-0116"
+    },
+    {
+     "id": "w234",
+     "hanzi": "生气",
+     "pinyin": "shēngqì",
+     "thai": "โกรธ",
+     "reviewed": false,
+     "hskId": "L1-0330"
+    },
+    {
+     "id": "w235",
+     "hanzi": "笑",
+     "pinyin": "xiào",
+     "thai": "หัวเราะ / ยิ้ม",
+     "reviewed": false,
+     "hskId": "L1-0408"
+    },
+    {
+     "id": "w236",
+     "hanzi": "觉得",
+     "pinyin": "juéde",
+     "thai": "รู้สึกว่า / คิดว่า",
+     "reviewed": false,
+     "hskId": "L1-0187"
+    },
+    {
+     "id": "w237",
+     "hanzi": "喜欢",
+     "pinyin": "xǐhuan",
+     "thai": "ชอบ",
+     "reviewed": false,
+     "hskId": "L1-0388"
+    },
+    {
+     "id": "w238",
+     "hanzi": "爱",
+     "pinyin": "ài",
+     "thai": "รัก",
+     "reviewed": false,
+     "hskId": "L1-0001"
+    },
+    {
+     "id": "w239",
+     "hanzi": "爱好",
+     "pinyin": "àihào",
+     "thai": "งานอดิเรก",
+     "reviewed": false,
+     "hskId": "L1-0002"
+    },
+    {
+     "id": "w240",
+     "hanzi": "唱歌",
+     "pinyin": "chànggē",
+     "thai": "ร้องเพลง",
+     "reviewed": false,
+     "hskId": "L1-0041"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L12-1",
+     "hanzi": "今天天气很好，不冷也不热。",
+     "pinyin": "jīntiān tiānqì hěn hǎo, bù lěng yě bù rè.",
+     "thai": "วันนี้อากาศดีมาก ไม่หนาวและไม่ร้อน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L12-2",
+     "hanzi": "他生病了，要去看病。",
+     "pinyin": "tā shēngbìng le, yào qù kànbìng.",
+     "thai": "เขาป่วยแล้ว ต้องไปหาหมอ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L12-3",
+     "hanzi": "我喜欢唱歌，你呢？",
+     "pinyin": "wǒ xǐhuan chànggē, nǐ ne?",
+     "thai": "ฉันชอบร้องเพลง แล้วคุณล่ะ",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L12",
+     "title": "อากาศ สุขภาพ และความรู้สึก",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "今天下雨了。",
+       "pinyin": "jīntiān xià yǔ le.",
+       "thai": "วันนี้ฝนตกแล้ว",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "是，天气很冷。",
+       "pinyin": "shì, tiānqì hěn lěng.",
+       "thai": "ใช่ อากาศหนาวมาก",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "你身体好吗？",
+       "pinyin": "nǐ shēntǐ hǎo ma?",
+       "thai": "คุณสุขภาพดีไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "很好，谢谢。",
+       "pinyin": "hěn hǎo, xièxie.",
+       "thai": "ดีมาก ขอบคุณ",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "title": "กิจกรรมและความชอบ",
+   "words": [
+    {
+     "id": "w241",
+     "hanzi": "看",
+     "pinyin": "kàn",
+     "thai": "ดู / มอง",
+     "reviewed": false,
+     "hskId": "L1-0192"
+    },
+    {
+     "id": "w242",
+     "hanzi": "听",
+     "pinyin": "tīng",
+     "thai": "ฟัง",
+     "reviewed": false,
+     "hskId": "L1-0361"
+    },
+    {
+     "id": "w243",
+     "hanzi": "说",
+     "pinyin": "shuō",
+     "thai": "พูด",
+     "reviewed": false,
+     "hskId": "L1-0349"
+    },
+    {
+     "id": "w244",
+     "hanzi": "唱",
+     "pinyin": "chàng",
+     "thai": "ร้อง",
+     "reviewed": false,
+     "hskId": "L1-0040"
+    },
+    {
+     "id": "w245",
+     "hanzi": "玩儿",
+     "pinyin": "wánr",
+     "thai": "เล่น",
+     "reviewed": false,
+     "hskId": "L1-0371"
+    },
+    {
+     "id": "w246",
+     "hanzi": "好玩儿",
+     "pinyin": "hǎowánr",
+     "thai": "สนุก",
+     "reviewed": false,
+     "hskId": "L1-0142"
+    },
+    {
+     "id": "w247",
+     "hanzi": "打球",
+     "pinyin": "dǎ qiú",
+     "thai": "เล่นบอล",
+     "reviewed": false,
+     "hskId": "L1-0060"
+    },
+    {
+     "id": "w248",
+     "hanzi": "球",
+     "pinyin": "qiú",
+     "thai": "ลูกบอล",
+     "reviewed": false,
+     "hskId": "L1-0301"
+    },
+    {
+     "id": "w249",
+     "hanzi": "电影",
+     "pinyin": "diànyǐng",
+     "thai": "ภาพยนตร์",
+     "reviewed": false,
+     "hskId": "L1-0082"
+    },
+    {
+     "id": "w250",
+     "hanzi": "歌",
+     "pinyin": "gē",
+     "thai": "เพลง",
+     "reviewed": false,
+     "hskId": "L1-0119"
+    },
+    {
+     "id": "w251",
+     "hanzi": "好看",
+     "pinyin": "hǎokàn",
+     "thai": "สวย / ดูดี",
+     "reviewed": false,
+     "hskId": "L1-0140"
+    },
+    {
+     "id": "w252",
+     "hanzi": "好听",
+     "pinyin": "hǎotīng",
+     "thai": "ไพเราะ",
+     "reviewed": false,
+     "hskId": "L1-0141"
+    },
+    {
+     "id": "w253",
+     "hanzi": "睡觉",
+     "pinyin": "shuìjiào",
+     "thai": "นอนหลับ",
+     "reviewed": false,
+     "hskId": "L1-0348"
+    },
+    {
+     "id": "w254",
+     "hanzi": "起床",
+     "pinyin": "qǐchuáng",
+     "thai": "ตื่นนอน",
+     "reviewed": false,
+     "hskId": "L1-0288"
+    },
+    {
+     "id": "w255",
+     "hanzi": "洗",
+     "pinyin": "xǐ",
+     "thai": "ล้าง / ซัก / อาบ",
+     "reviewed": false,
+     "hskId": "L1-0386"
+    },
+    {
+     "id": "w256",
+     "hanzi": "跑",
+     "pinyin": "pǎo",
+     "thai": "วิ่ง",
+     "reviewed": false,
+     "hskId": "L1-0283"
+    },
+    {
+     "id": "w257",
+     "hanzi": "上网",
+     "pinyin": "shàngwǎng",
+     "thai": "เล่นอินเทอร์เน็ต",
+     "reviewed": false,
+     "hskId": "L1-0321"
+    },
+    {
+     "id": "w258",
+     "hanzi": "说话",
+     "pinyin": "shuōhuà",
+     "thai": "พูดคุย",
+     "reviewed": false,
+     "hskId": "L1-0350"
+    },
+    {
+     "id": "w259",
+     "hanzi": "打电话",
+     "pinyin": "dǎ diànhuà",
+     "thai": "โทรศัพท์",
+     "reviewed": false,
+     "hskId": "L1-0058"
+    },
+    {
+     "id": "w260",
+     "hanzi": "打开",
+     "pinyin": "dǎkāi",
+     "thai": "เปิด",
+     "reviewed": false,
+     "hskId": "L1-0059"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L13-1",
+     "hanzi": "我喜欢看电影，也喜欢听歌。",
+     "pinyin": "wǒ xǐhuan kàn diànyǐng, yě xǐhuan tīng gē.",
+     "thai": "ฉันชอบดูภาพยนตร์ และชอบฟังเพลงด้วย",
+     "reviewed": false
+    },
+    {
+     "id": "s-L13-2",
+     "hanzi": "他在上网，没有打电话。",
+     "pinyin": "tā zài shàngwǎng, méiyǒu dǎ diànhuà.",
+     "thai": "เขากำลังเล่นอินเทอร์เน็ต ไม่ได้โทรศัพท์",
+     "reviewed": false
+    },
+    {
+     "id": "s-L13-3",
+     "hanzi": "我们一起去打球吧。",
+     "pinyin": "wǒmen yīqǐ qù dǎqiú ba.",
+     "thai": "พวกเราไปเล่นบอลด้วยกันเถอะ",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L13",
+     "title": "กิจกรรมและความชอบ",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你的爱好是什么？",
+       "pinyin": "nǐ de àihào shì shénme?",
+       "thai": "งานอดิเรกของคุณคืออะไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我喜欢打球和看电影。",
+       "pinyin": "wǒ xǐhuan dǎqiú hé kàn diànyǐng.",
+       "thai": "ฉันชอบเล่นบอลและดูภาพยนตร์",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "电影好看吗？",
+       "pinyin": "diànyǐng hǎokàn ma?",
+       "thai": "ภาพยนตร์สวยไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "很好看，也很好玩儿。",
+       "pinyin": "hěn hǎokàn, yě hěn hǎowánr.",
+       "thai": "สวยมาก และสนุกด้วย",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "title": "คำช่วยและคำวิเศษณ์ที่ใช้บ่อย",
+   "words": [
+    {
+     "id": "w261",
+     "hanzi": "能",
+     "pinyin": "néng",
+     "thai": "สามารถ / ได้",
+     "reviewed": false,
+     "hskId": "L1-0270"
+    },
+    {
+     "id": "w262",
+     "hanzi": "会",
+     "pinyin": "huì",
+     "thai": "เป็น (มีทักษะ) / จะ",
+     "reviewed": false,
+     "hskId": "L1-0160"
+    },
+    {
+     "id": "w263",
+     "hanzi": "正在",
+     "pinyin": "zhèngzài",
+     "thai": "กำลัง",
+     "reviewed": false,
+     "hskId": "L1-0473"
+    },
+    {
+     "id": "w264",
+     "hanzi": "了",
+     "pinyin": "le",
+     "thai": "แล้ว (บอกการเปลี่ยนแปลงหรือเสร็จสิ้น)",
+     "reviewed": false,
+     "hskId": "L1-0210"
+    },
+    {
+     "id": "w265",
+     "hanzi": "过",
+     "pinyin": "guò",
+     "thai": "เคย (ผ่านประสบการณ์)",
+     "reviewed": false,
+     "hskId": "L1-0131"
+    },
+    {
+     "id": "w266",
+     "hanzi": "着",
+     "pinyin": "zhe",
+     "thai": "อยู่ (การกระทำต่อเนื่อง)",
+     "reviewed": false,
+     "hskId": "L1-0469"
+    },
+    {
+     "id": "w267",
+     "hanzi": "也",
+     "pinyin": "yě",
+     "thai": "ก็ / ด้วย",
+     "reviewed": false,
+     "hskId": "L1-0425"
+    },
+    {
+     "id": "w268",
+     "hanzi": "都",
+     "pinyin": "dōu",
+     "thai": "ทั้งหมด",
+     "reviewed": false,
+     "hskId": "L1-0089"
+    },
+    {
+     "id": "w269",
+     "hanzi": "很",
+     "pinyin": "hěn",
+     "thai": "มาก",
+     "reviewed": false,
+     "hskId": "L1-0146"
+    },
+    {
+     "id": "w270",
+     "hanzi": "非常",
+     "pinyin": "fēicháng",
+     "thai": "มากๆ",
+     "reviewed": false,
+     "hskId": "L1-0108"
+    },
+    {
+     "id": "w271",
+     "hanzi": "还",
+     "pinyin": "hái",
+     "thai": "ยัง / อีก",
+     "reviewed": false,
+     "hskId": "L1-0132"
+    },
+    {
+     "id": "w272",
+     "hanzi": "就",
+     "pinyin": "jiù",
+     "thai": "ก็ / ทันที",
+     "reviewed": false,
+     "hskId": "L1-0186"
+    },
+    {
+     "id": "w273",
+     "hanzi": "再",
+     "pinyin": "zài",
+     "thai": "อีกครั้ง",
+     "reviewed": false,
+     "hskId": "L1-0453"
+    },
+    {
+     "id": "w274",
+     "hanzi": "先",
+     "pinyin": "xiān",
+     "thai": "ก่อน",
+     "reviewed": false,
+     "hskId": "L1-0397"
+    },
+    {
+     "id": "w275",
+     "hanzi": "一起",
+     "pinyin": "yīqǐ",
+     "thai": "ด้วยกัน",
+     "reviewed": false,
+     "hskId": "L1-0438"
+    },
+    {
+     "id": "w276",
+     "hanzi": "马上",
+     "pinyin": "mǎshàng",
+     "thai": "ทันที",
+     "reviewed": false,
+     "hskId": "L1-0226"
+    },
+    {
+     "id": "w277",
+     "hanzi": "常常",
+     "pinyin": "chángcháng",
+     "thai": "บ่อยๆ",
+     "reviewed": false,
+     "hskId": "L1-0039"
+    },
+    {
+     "id": "w278",
+     "hanzi": "别",
+     "pinyin": "bié",
+     "thai": "อย่า",
+     "reviewed": false,
+     "hskId": "L1-0025"
+    },
+    {
+     "id": "w279",
+     "hanzi": "真",
+     "pinyin": "zhēn",
+     "thai": "จริงๆ",
+     "reviewed": false,
+     "hskId": "L1-0470"
+    },
+    {
+     "id": "w280",
+     "hanzi": "最",
+     "pinyin": "zuì",
+     "thai": "ที่สุด",
+     "reviewed": false,
+     "hskId": "L1-0492"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L14-1",
+     "hanzi": "我会说汉语，也会写汉字。",
+     "pinyin": "wǒ huì shuō Hànyǔ, yě huì xiě Hànzì.",
+     "thai": "ฉันพูดภาษาจีนได้ และเขียนตัวอักษรจีนได้ด้วย",
+     "reviewed": false
+    },
+    {
+     "id": "s-L14-2",
+     "hanzi": "他正在睡觉。",
+     "pinyin": "tā zhèngzài shuìjiào.",
+     "thai": "เขากำลังนอนหลับ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L14-3",
+     "hanzi": "我们一起去，别太累。",
+     "pinyin": "wǒmen yīqǐ qù, bié tài lèi.",
+     "thai": "เราไปด้วยกัน อย่าเหนื่อยเกินไป",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L14",
+     "title": "คำช่วยและคำวิเศษณ์ที่ใช้บ่อย",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "你会说汉语吗？",
+       "pinyin": "nǐ huì shuō Hànyǔ ma?",
+       "thai": "คุณพูดภาษาจีนได้ไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "我会一点儿。",
+       "pinyin": "wǒ huì yīdiǎnr.",
+       "thai": "ฉันพูดได้นิดหน่อย",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "你常常说汉语吗？",
+       "pinyin": "nǐ chángcháng shuō Hànyǔ ma?",
+       "thai": "คุณพูดภาษาจีนบ่อยไหม",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "常常说，我很喜欢。",
+       "pinyin": "chángcháng shuō, wǒ hěn xǐhuan.",
+       "thai": "พูดบ่อย ฉันชอบมาก",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "title": "คำถาม คำชี้เฉพาะ และคำคุณศัพท์",
+   "words": [
+    {
+     "id": "w281",
+     "hanzi": "这",
+     "pinyin": "zhè",
+     "thai": "นี่ / นี้",
+     "reviewed": false,
+     "hskId": "L1-0464"
+    },
+    {
+     "id": "w282",
+     "hanzi": "那",
+     "pinyin": "nà",
+     "thai": "นั่น / นั้น",
+     "reviewed": false,
+     "hskId": "L1-0254"
+    },
+    {
+     "id": "w283",
+     "hanzi": "哪",
+     "pinyin": "nǎ",
+     "thai": "ไหน",
+     "reviewed": false,
+     "hskId": "L1-0250"
+    },
+    {
+     "id": "w284",
+     "hanzi": "这里",
+     "pinyin": "zhèlǐ",
+     "thai": "ที่นี่",
+     "reviewed": false,
+     "hskId": "L1-0466"
+    },
+    {
+     "id": "w285",
+     "hanzi": "那里",
+     "pinyin": "nàlǐ",
+     "thai": "ที่นั่น",
+     "reviewed": false,
+     "hskId": "L1-0256"
+    },
+    {
+     "id": "w286",
+     "hanzi": "哪里",
+     "pinyin": "nǎlǐ",
+     "thai": "ที่ไหน",
+     "reviewed": false,
+     "hskId": "L1-0251"
+    },
+    {
+     "id": "w287",
+     "hanzi": "这些",
+     "pinyin": "zhèxiē",
+     "thai": "เหล่านี้",
+     "reviewed": false,
+     "hskId": "L1-0468"
+    },
+    {
+     "id": "w288",
+     "hanzi": "那些",
+     "pinyin": "nàxiē",
+     "thai": "เหล่านั้น",
+     "reviewed": false,
+     "hskId": "L1-0258"
+    },
+    {
+     "id": "w289",
+     "hanzi": "哪些",
+     "pinyin": "nǎxiē",
+     "thai": "อันไหนบ้าง",
+     "reviewed": false,
+     "hskId": "L1-0253"
+    },
+    {
+     "id": "w290",
+     "hanzi": "谁",
+     "pinyin": "shéi",
+     "thai": "ใคร",
+     "reviewed": false,
+     "hskId": "L1-0325"
+    },
+    {
+     "id": "w291",
+     "hanzi": "怎么",
+     "pinyin": "zěnme",
+     "thai": "อย่างไร",
+     "reviewed": false,
+     "hskId": "L1-0460"
+    },
+    {
+     "id": "w292",
+     "hanzi": "呢",
+     "pinyin": "ne",
+     "thai": "ล่ะ (คำลงท้ายคำถาม)",
+     "reviewed": false,
+     "hskId": "L1-0269"
+    },
+    {
+     "id": "w293",
+     "hanzi": "吧",
+     "pinyin": "ba",
+     "thai": "เถอะ / นะ (คำลงท้าย)",
+     "reviewed": false,
+     "hskId": "L1-0005"
+    },
+    {
+     "id": "w294",
+     "hanzi": "大",
+     "pinyin": "dà",
+     "thai": "ใหญ่",
+     "reviewed": false,
+     "hskId": "L1-0061"
+    },
+    {
+     "id": "w295",
+     "hanzi": "小",
+     "pinyin": "xiǎo",
+     "thai": "เล็ก",
+     "reviewed": false,
+     "hskId": "L1-0401"
+    },
+    {
+     "id": "w296",
+     "hanzi": "新",
+     "pinyin": "xīn",
+     "thai": "ใหม่",
+     "reviewed": false,
+     "hskId": "L1-0411"
+    },
+    {
+     "id": "w297",
+     "hanzi": "高",
+     "pinyin": "gāo",
+     "thai": "สูง",
+     "reviewed": false,
+     "hskId": "L1-0115"
+    },
+    {
+     "id": "w298",
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "thai": "เร็ว",
+     "reviewed": false,
+     "hskId": "L1-0204"
+    },
+    {
+     "id": "w299",
+     "hanzi": "慢",
+     "pinyin": "màn",
+     "thai": "ช้า",
+     "reviewed": false,
+     "hskId": "L1-0229"
+    },
+    {
+     "id": "w300",
+     "hanzi": "难",
+     "pinyin": "nán",
+     "thai": "ยาก",
+     "reviewed": false,
+     "hskId": "L1-0268"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s-L15-1",
+     "hanzi": "这是什么？这是我的手机。",
+     "pinyin": "zhè shì shénme? zhè shì wǒ de shǒujī.",
+     "thai": "นี่คืออะไร นี่คือโทรศัพท์ของฉัน",
+     "reviewed": false
+    },
+    {
+     "id": "s-L15-2",
+     "hanzi": "谁是你的老师？",
+     "pinyin": "shéi shì nǐ de lǎoshī?",
+     "thai": "ใครเป็นครูของคุณ",
+     "reviewed": false
+    },
+    {
+     "id": "s-L15-3",
+     "hanzi": "那个大，这个小。",
+     "pinyin": "nàge dà, zhège xiǎo.",
+     "thai": "อันนั้นใหญ่ อันนี้เล็ก",
+     "reviewed": false
+    }
+   ],
+   "dialogues": [
+    {
+     "id": "d-L15",
+     "title": "คำถาม คำชี้เฉพาะ และคำคุณศัพท์",
+     "lines": [
+      {
+       "speaker": "A",
+       "hanzi": "这是谁的手机？",
+       "pinyin": "zhè shì shéi de shǒujī?",
+       "thai": "นี่เป็นโทรศัพท์ของใคร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "是我的。",
+       "pinyin": "shì wǒ de.",
+       "thai": "ของฉัน",
+       "reviewed": false
+      },
+      {
+       "speaker": "A",
+       "hanzi": "那是什么？",
+       "pinyin": "nà shì shénme?",
+       "thai": "นั่นคืออะไร",
+       "reviewed": false
+      },
+      {
+       "speaker": "B",
+       "hanzi": "那是新电脑，很快。",
+       "pinyin": "nà shì xīn diànnǎo, hěn kuài.",
+       "thai": "นั่นคือคอมพิวเตอร์ใหม่ เร็วมาก",
+       "reviewed": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

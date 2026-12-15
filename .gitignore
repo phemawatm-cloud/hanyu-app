@@ -1,0 +1,7 @@
+.p0-eval/
+.venv-p0/
+dist/
+models/
+node_modules/
+.claude/
+.DS_Store

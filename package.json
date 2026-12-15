@@ -1,0 +1,36 @@
+{
+  "name": "hanyu-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test:p0": "node scripts/run-tests.mjs p0",
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "test:p1": "node scripts/run-tests.mjs p1",
+    "build:strokes": "node scripts/build-strokes.mjs",
+    "test:p2": "node scripts/run-tests.mjs p2",
+    "check:content": "node scripts/check-content.mjs",
+    "build:manifest": "node scripts/build-manifest.mjs",
+    "make:audio": "HF_HUB_OFFLINE=1 .venv-p0/bin/python -I scripts/make-audio.py",
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test:p3": "node scripts/run-tests.mjs p3",
+    "make:logo": "python3 -I scripts/make-logo.py",
+    "check:svelte": "svelte-check --tsconfig ./tsconfig.json",
+    "preview": "vite preview",
+    "test:p4": "node scripts/run-tests.mjs p4",
+    "test:p5": "node scripts/run-tests.mjs p5",
+    "serve:mobile": "node scripts/serve-mobile.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.3"
+  }
+}

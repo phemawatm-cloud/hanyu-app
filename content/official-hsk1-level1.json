@@ -1,0 +1,2505 @@
+{
+"source": "ivankra/hsk30 hsk30.csv (MIT), HSK 3.0 level 1 rows of the 2021 list; derived columns only",
+"words": [
+{
+"id": "L1-0001",
+"simplified": "爱",
+"pinyin": "ài"
+},
+{
+"id": "L1-0002",
+"simplified": "爱好",
+"pinyin": "àihào"
+},
+{
+"id": "L1-0003",
+"simplified": "八",
+"pinyin": "bā"
+},
+{
+"id": "L1-0004",
+"simplified": "爸爸|爸",
+"pinyin": "bàba|bà"
+},
+{
+"id": "L1-0005",
+"simplified": "吧",
+"pinyin": "ba"
+},
+{
+"id": "L1-0006",
+"simplified": "白",
+"pinyin": "bái"
+},
+{
+"id": "L1-0007",
+"simplified": "白天",
+"pinyin": "báitiān"
+},
+{
+"id": "L1-0008",
+"simplified": "百",
+"pinyin": "bǎi"
+},
+{
+"id": "L1-0009",
+"simplified": "班",
+"pinyin": "bān"
+},
+{
+"id": "L1-0010",
+"simplified": "半",
+"pinyin": "bàn"
+},
+{
+"id": "L1-0011",
+"simplified": "半年",
+"pinyin": "bàn nián"
+},
+{
+"id": "L1-0012",
+"simplified": "半天",
+"pinyin": "bàntiān"
+},
+{
+"id": "L1-0013",
+"simplified": "帮",
+"pinyin": "bāng"
+},
+{
+"id": "L1-0014",
+"simplified": "帮忙",
+"pinyin": "bāngmáng"
+},
+{
+"id": "L1-0015",
+"simplified": "包",
+"pinyin": "bāo"
+},
+{
+"id": "L1-0016",
+"simplified": "包子",
+"pinyin": "bāozi"
+},
+{
+"id": "L1-0017",
+"simplified": "杯",
+"pinyin": "bēi"
+},
+{
+"id": "L1-0018",
+"simplified": "杯子",
+"pinyin": "bēizi"
+},
+{
+"id": "L1-0019",
+"simplified": "北",
+"pinyin": "běi"
+},
+{
+"id": "L1-0020",
+"simplified": "北边",
+"pinyin": "běibian"
+},
+{
+"id": "L1-0021",
+"simplified": "北京",
+"pinyin": "Běijīng"
+},
+{
+"id": "L1-0022",
+"simplified": "本",
+"pinyin": "běn"
+},
+{
+"id": "L1-0023",
+"simplified": "本子",
+"pinyin": "běnzi"
+},
+{
+"id": "L1-0024",
+"simplified": "比",
+"pinyin": "bǐ"
+},
+{
+"id": "L1-0025",
+"simplified": "别",
+"pinyin": "bié"
+},
+{
+"id": "L1-0026",
+"simplified": "别的",
+"pinyin": "biéde"
+},
+{
+"id": "L1-0027",
+"simplified": "别人",
+"pinyin": "biérén"
+},
+{
+"id": "L1-0028",
+"simplified": "病",
+"pinyin": "bìng"
+},
+{
+"id": "L1-0029",
+"simplified": "病人",
+"pinyin": "bìngrén"
+},
+{
+"id": "L1-0030",
+"simplified": "不大",
+"pinyin": "bù dà"
+},
+{
+"id": "L1-0031",
+"simplified": "不对",
+"pinyin": "bùduì"
+},
+{
+"id": "L1-0032",
+"simplified": "不客气",
+"pinyin": "bù kèqì"
+},
+{
+"id": "L1-0033",
+"simplified": "不用",
+"pinyin": "bùyòng"
+},
+{
+"id": "L1-0034",
+"simplified": "不",
+"pinyin": "bù"
+},
+{
+"id": "L1-0035",
+"simplified": "菜",
+"pinyin": "cài"
+},
+{
+"id": "L1-0036",
+"simplified": "茶",
+"pinyin": "chá"
+},
+{
+"id": "L1-0037",
+"simplified": "差",
+"pinyin": "chà"
+},
+{
+"id": "L1-0038",
+"simplified": "常",
+"pinyin": "cháng"
+},
+{
+"id": "L1-0039",
+"simplified": "常常",
+"pinyin": "chángcháng"
+},
+{
+"id": "L1-0040",
+"simplified": "唱",
+"pinyin": "chàng"
+},
+{
+"id": "L1-0041",
+"simplified": "唱歌",
+"pinyin": "chànggē"
+},
+{
+"id": "L1-0042",
+"simplified": "车",
+"pinyin": "chē"
+},
+{
+"id": "L1-0043",
+"simplified": "车票",
+"pinyin": "chēpiào"
+},
+{
+"id": "L1-0044",
+"simplified": "车上",
+"pinyin": "chē shang"
+},
+{
+"id": "L1-0045",
+"simplified": "车站",
+"pinyin": "chēzhàn"
+},
+{
+"id": "L1-0046",
+"simplified": "吃",
+"pinyin": "chī"
+},
+{
+"id": "L1-0047",
+"simplified": "吃饭",
+"pinyin": "chīfàn"
+},
+{
+"id": "L1-0048",
+"simplified": "出",
+"pinyin": "chū"
+},
+{
+"id": "L1-0049",
+"simplified": "出来",
+"pinyin": "chūlái"
+},
+{
+"id": "L1-0050",
+"simplified": "出去",
+"pinyin": "chūqù"
+},
+{
+"id": "L1-0051",
+"simplified": "穿",
+"pinyin": "chuān"
+},
+{
+"id": "L1-0052",
+"simplified": "床",
+"pinyin": "chuáng"
+},
+{
+"id": "L1-0053",
+"simplified": "次",
+"pinyin": "cì"
+},
+{
+"id": "L1-0054",
+"simplified": "从",
+"pinyin": "cóng"
+},
+{
+"id": "L1-0055",
+"simplified": "错",
+"pinyin": "cuò"
+},
+{
+"id": "L1-0056",
+"simplified": "打",
+"pinyin": "dǎ"
+},
+{
+"id": "L1-0057",
+"simplified": "打车",
+"pinyin": "dǎchē"
+},
+{
+"id": "L1-0058",
+"simplified": "打电话",
+"pinyin": "dǎ diànhuà"
+},
+{
+"id": "L1-0059",
+"simplified": "打开",
+"pinyin": "dǎkāi"
+},
+{
+"id": "L1-0060",
+"simplified": "打球",
+"pinyin": "dǎ qiú"
+},
+{
+"id": "L1-0061",
+"simplified": "大",
+"pinyin": "dà"
+},
+{
+"id": "L1-0062",
+"simplified": "大学",
+"pinyin": "dàxué"
+},
+{
+"id": "L1-0063",
+"simplified": "大学生",
+"pinyin": "dàxuéshēng"
+},
+{
+"id": "L1-0064",
+"simplified": "到",
+"pinyin": "dào"
+},
+{
+"id": "L1-0065",
+"simplified": "得到",
+"pinyin": "dédào"
+},
+{
+"id": "L1-0066",
+"simplified": "地",
+"pinyin": "de"
+},
+{
+"id": "L1-0067",
+"simplified": "的",
+"pinyin": "de"
+},
+{
+"id": "L1-0068",
+"simplified": "等",
+"pinyin": "děng"
+},
+{
+"id": "L1-0069",
+"simplified": "地",
+"pinyin": "dì"
+},
+{
+"id": "L1-0070",
+"simplified": "地点",
+"pinyin": "dìdiǎn"
+},
+{
+"id": "L1-0071",
+"simplified": "地方",
+"pinyin": "dìfang"
+},
+{
+"id": "L1-0072",
+"simplified": "地上",
+"pinyin": "dìshang"
+},
+{
+"id": "L1-0073",
+"simplified": "地图",
+"pinyin": "dìtú"
+},
+{
+"id": "L1-0074",
+"simplified": "弟弟|弟",
+"pinyin": "dìdi|dì"
+},
+{
+"id": "L1-0075",
+"simplified": "第（第二）",
+"pinyin": "dì (dì-èr)"
+},
+{
+"id": "L1-0076",
+"simplified": "点",
+"pinyin": "diǎn"
+},
+{
+"id": "L1-0077",
+"simplified": "电",
+"pinyin": "diàn"
+},
+{
+"id": "L1-0078",
+"simplified": "电话",
+"pinyin": "diànhuà"
+},
+{
+"id": "L1-0079",
+"simplified": "电脑",
+"pinyin": "diànnǎo"
+},
+{
+"id": "L1-0080",
+"simplified": "电视",
+"pinyin": "diànshì"
+},
+{
+"id": "L1-0081",
+"simplified": "电视机",
+"pinyin": "diànshìjī"
+},
+{
+"id": "L1-0082",
+"simplified": "电影",
+"pinyin": "diànyǐng"
+},
+{
+"id": "L1-0083",
+"simplified": "电影院",
+"pinyin": "diànyǐngyuàn"
+},
+{
+"id": "L1-0084",
+"simplified": "东",
+"pinyin": "dōng"
+},
+{
+"id": "L1-0085",
+"simplified": "东边",
+"pinyin": "dōngbian"
+},
+{
+"id": "L1-0086",
+"simplified": "东西",
+"pinyin": "dōngxi"
+},
+{
+"id": "L1-0087",
+"simplified": "动",
+"pinyin": "dòng"
+},
+{
+"id": "L1-0088",
+"simplified": "动作",
+"pinyin": "dòngzuò"
+},
+{
+"id": "L1-0089",
+"simplified": "都",
+"pinyin": "dōu"
+},
+{
+"id": "L1-0090",
+"simplified": "读",
+"pinyin": "dú"
+},
+{
+"id": "L1-0091",
+"simplified": "读书",
+"pinyin": "dúshū"
+},
+{
+"id": "L1-0092",
+"simplified": "对",
+"pinyin": "duì"
+},
+{
+"id": "L1-0093",
+"simplified": "对不起",
+"pinyin": "duìbuqǐ"
+},
+{
+"id": "L1-0094",
+"simplified": "多",
+"pinyin": "duō"
+},
+{
+"id": "L1-0095",
+"simplified": "多少",
+"pinyin": "duōshao"
+},
+{
+"id": "L1-0096",
+"simplified": "饿",
+"pinyin": "è"
+},
+{
+"id": "L1-0097",
+"simplified": "儿子",
+"pinyin": "érzi"
+},
+{
+"id": "L1-0098",
+"simplified": "二",
+"pinyin": "èr"
+},
+{
+"id": "L1-0099",
+"simplified": "饭",
+"pinyin": "fàn"
+},
+{
+"id": "L1-0100",
+"simplified": "饭店",
+"pinyin": "fàndiàn"
+},
+{
+"id": "L1-0101",
+"simplified": "房间",
+"pinyin": "fángjiān"
+},
+{
+"id": "L1-0102",
+"simplified": "房子",
+"pinyin": "fángzi"
+},
+{
+"id": "L1-0103",
+"simplified": "放",
+"pinyin": "fàng"
+},
+{
+"id": "L1-0104",
+"simplified": "放假",
+"pinyin": "fàngjià"
+},
+{
+"id": "L1-0105",
+"simplified": "放学",
+"pinyin": "fàngxué"
+},
+{
+"id": "L1-0106",
+"simplified": "飞",
+"pinyin": "fēi"
+},
+{
+"id": "L1-0107",
+"simplified": "飞机",
+"pinyin": "fēijī"
+},
+{
+"id": "L1-0108",
+"simplified": "非常",
+"pinyin": "fēicháng"
+},
+{
+"id": "L1-0109",
+"simplified": "分",
+"pinyin": "fēn"
+},
+{
+"id": "L1-0110",
+"simplified": "风",
+"pinyin": "fēng"
+},
+{
+"id": "L1-0111",
+"simplified": "干",
+"pinyin": "gān"
+},
+{
+"id": "L1-0112",
+"simplified": "干净",
+"pinyin": "gānjìng"
+},
+{
+"id": "L1-0113",
+"simplified": "干",
+"pinyin": "gàn"
+},
+{
+"id": "L1-0114",
+"simplified": "干什么",
+"pinyin": "gàn shénme"
+},
+{
+"id": "L1-0115",
+"simplified": "高",
+"pinyin": "gāo"
+},
+{
+"id": "L1-0116",
+"simplified": "高兴",
+"pinyin": "gāoxìng"
+},
+{
+"id": "L1-0117",
+"simplified": "告诉",
+"pinyin": "gàosu"
+},
+{
+"id": "L1-0118",
+"simplified": "哥哥|哥",
+"pinyin": "gēge|gē"
+},
+{
+"id": "L1-0119",
+"simplified": "歌",
+"pinyin": "gē"
+},
+{
+"id": "L1-0120",
+"simplified": "个",
+"pinyin": "gè"
+},
+{
+"id": "L1-0121",
+"simplified": "给",
+"pinyin": "gěi"
+},
+{
+"id": "L1-0122",
+"simplified": "跟",
+"pinyin": "gēn"
+},
+{
+"id": "L1-0123",
+"simplified": "工人",
+"pinyin": "gōngrén"
+},
+{
+"id": "L1-0124",
+"simplified": "工作",
+"pinyin": "gōngzuò"
+},
+{
+"id": "L1-0125",
+"simplified": "关",
+"pinyin": "guān"
+},
+{
+"id": "L1-0126",
+"simplified": "关上",
+"pinyin": "guānshang"
+},
+{
+"id": "L1-0127",
+"simplified": "贵",
+"pinyin": "guì"
+},
+{
+"id": "L1-0128",
+"simplified": "国",
+"pinyin": "guó"
+},
+{
+"id": "L1-0129",
+"simplified": "国家",
+"pinyin": "guójiā"
+},
+{
+"id": "L1-0130",
+"simplified": "国外",
+"pinyin": "guó wài"
+},
+{
+"id": "L1-0131",
+"simplified": "过",
+"pinyin": "guò"
+},
+{
+"id": "L1-0132",
+"simplified": "还",
+"pinyin": "hái"
+},
+{
+"id": "L1-0133",
+"simplified": "还是",
+"pinyin": "háishi"
+},
+{
+"id": "L1-0134",
+"simplified": "还有",
+"pinyin": "hái yǒu"
+},
+{
+"id": "L1-0135",
+"simplified": "孩子",
+"pinyin": "háizi"
+},
+{
+"id": "L1-0136",
+"simplified": "汉语",
+"pinyin": "Hànyǔ"
+},
+{
+"id": "L1-0137",
+"simplified": "汉字",
+"pinyin": "Hànzì"
+},
+{
+"id": "L1-0138",
+"simplified": "好",
+"pinyin": "hǎo"
+},
+{
+"id": "L1-0139",
+"simplified": "好吃",
+"pinyin": "hǎochī"
+},
+{
+"id": "L1-0140",
+"simplified": "好看",
+"pinyin": "hǎokàn"
+},
+{
+"id": "L1-0141",
+"simplified": "好听",
+"pinyin": "hǎotīng"
+},
+{
+"id": "L1-0142",
+"simplified": "好玩儿",
+"pinyin": "hǎowánr"
+},
+{
+"id": "L1-0143",
+"simplified": "号",
+"pinyin": "hào"
+},
+{
+"id": "L1-0144",
+"simplified": "喝",
+"pinyin": "hē"
+},
+{
+"id": "L1-0145",
+"simplified": "和",
+"pinyin": "hé"
+},
+{
+"id": "L1-0146",
+"simplified": "很",
+"pinyin": "hěn"
+},
+{
+"id": "L1-0147",
+"simplified": "后",
+"pinyin": "hòu"
+},
+{
+"id": "L1-0148",
+"simplified": "后边",
+"pinyin": "hòubian"
+},
+{
+"id": "L1-0149",
+"simplified": "后天",
+"pinyin": "hòutiān"
+},
+{
+"id": "L1-0150",
+"simplified": "花",
+"pinyin": "huā"
+},
+{
+"id": "L1-0151",
+"simplified": "话",
+"pinyin": "huà"
+},
+{
+"id": "L1-0152",
+"simplified": "坏",
+"pinyin": "huài"
+},
+{
+"id": "L1-0153",
+"simplified": "还",
+"pinyin": "huán"
+},
+{
+"id": "L1-0154",
+"simplified": "回",
+"pinyin": "huí"
+},
+{
+"id": "L1-0155",
+"simplified": "回答",
+"pinyin": "huídá"
+},
+{
+"id": "L1-0156",
+"simplified": "回到",
+"pinyin": "huídào"
+},
+{
+"id": "L1-0157",
+"simplified": "回家",
+"pinyin": "huí jiā"
+},
+{
+"id": "L1-0158",
+"simplified": "回来",
+"pinyin": "huílái"
+},
+{
+"id": "L1-0159",
+"simplified": "回去",
+"pinyin": "huíqù"
+},
+{
+"id": "L1-0160",
+"simplified": "会",
+"pinyin": "huì"
+},
+{
+"id": "L1-0161",
+"simplified": "火车",
+"pinyin": "huǒchē"
+},
+{
+"id": "L1-0162",
+"simplified": "机场",
+"pinyin": "jīchǎng"
+},
+{
+"id": "L1-0163",
+"simplified": "机票",
+"pinyin": "jīpiào"
+},
+{
+"id": "L1-0164",
+"simplified": "鸡蛋",
+"pinyin": "jīdàn"
+},
+{
+"id": "L1-0165",
+"simplified": "几",
+"pinyin": "jǐ"
+},
+{
+"id": "L1-0166",
+"simplified": "记",
+"pinyin": "jì"
+},
+{
+"id": "L1-0167",
+"simplified": "记得",
+"pinyin": "jìde"
+},
+{
+"id": "L1-0168",
+"simplified": "记住",
+"pinyin": "jìzhù"
+},
+{
+"id": "L1-0169",
+"simplified": "家",
+"pinyin": "jiā"
+},
+{
+"id": "L1-0170",
+"simplified": "家里",
+"pinyin": "jiā li"
+},
+{
+"id": "L1-0171",
+"simplified": "家人",
+"pinyin": "jiārén"
+},
+{
+"id": "L1-0172",
+"simplified": "间",
+"pinyin": "jiān"
+},
+{
+"id": "L1-0173",
+"simplified": "见",
+"pinyin": "jiàn"
+},
+{
+"id": "L1-0174",
+"simplified": "见面",
+"pinyin": "jiànmiàn"
+},
+{
+"id": "L1-0175",
+"simplified": "教",
+"pinyin": "jiāo"
+},
+{
+"id": "L1-0176",
+"simplified": "叫",
+"pinyin": "jiào"
+},
+{
+"id": "L1-0177",
+"simplified": "教学楼",
+"pinyin": "jiàoxuélóu"
+},
+{
+"id": "L1-0178",
+"simplified": "姐姐|姐",
+"pinyin": "jiějie|jiě"
+},
+{
+"id": "L1-0179",
+"simplified": "介绍",
+"pinyin": "jièshào"
+},
+{
+"id": "L1-0180",
+"simplified": "今年",
+"pinyin": "jīnnián"
+},
+{
+"id": "L1-0181",
+"simplified": "今天",
+"pinyin": "jīntiān"
+},
+{
+"id": "L1-0182",
+"simplified": "进",
+"pinyin": "jìn"
+},
+{
+"id": "L1-0183",
+"simplified": "进来",
+"pinyin": "jìnlái"
+},
+{
+"id": "L1-0184",
+"simplified": "进去",
+"pinyin": "jìnqù"
+},
+{
+"id": "L1-0185",
+"simplified": "九",
+"pinyin": "jiǔ"
+},
+{
+"id": "L1-0186",
+"simplified": "就",
+"pinyin": "jiù"
+},
+{
+"id": "L1-0187",
+"simplified": "觉得",
+"pinyin": "juéde"
+},
+{
+"id": "L1-0188",
+"simplified": "开",
+"pinyin": "kāi"
+},
+{
+"id": "L1-0189",
+"simplified": "开车",
+"pinyin": "kāichē"
+},
+{
+"id": "L1-0190",
+"simplified": "开会",
+"pinyin": "kāihuì"
+},
+{
+"id": "L1-0191",
+"simplified": "开玩笑",
+"pinyin": "kāi wánxiào"
+},
+{
+"id": "L1-0192",
+"simplified": "看",
+"pinyin": "kàn"
+},
+{
+"id": "L1-0193",
+"simplified": "看病",
+"pinyin": "kànbìng"
+},
+{
+"id": "L1-0194",
+"simplified": "看到",
+"pinyin": "kàndào"
+},
+{
+"id": "L1-0195",
+"simplified": "看见",
+"pinyin": "kànjiàn"
+},
+{
+"id": "L1-0196",
+"simplified": "考",
+"pinyin": "kǎo"
+},
+{
+"id": "L1-0197",
+"simplified": "考试",
+"pinyin": "kǎoshì"
+},
+{
+"id": "L1-0198",
+"simplified": "渴",
+"pinyin": "kě"
+},
+{
+"id": "L1-0199",
+"simplified": "课",
+"pinyin": "kè"
+},
+{
+"id": "L1-0200",
+"simplified": "课本",
+"pinyin": "kèběn"
+},
+{
+"id": "L1-0201",
+"simplified": "课文",
+"pinyin": "kèwén"
+},
+{
+"id": "L1-0202",
+"simplified": "口",
+"pinyin": "kǒu"
+},
+{
+"id": "L1-0203",
+"simplified": "块",
+"pinyin": "kuài"
+},
+{
+"id": "L1-0204",
+"simplified": "快",
+"pinyin": "kuài"
+},
+{
+"id": "L1-0205",
+"simplified": "来",
+"pinyin": "lái"
+},
+{
+"id": "L1-0206",
+"simplified": "来到",
+"pinyin": "láidào"
+},
+{
+"id": "L1-0207",
+"simplified": "老",
+"pinyin": "lǎo"
+},
+{
+"id": "L1-0208",
+"simplified": "老人",
+"pinyin": "lǎorén"
+},
+{
+"id": "L1-0209",
+"simplified": "老师",
+"pinyin": "lǎoshī"
+},
+{
+"id": "L1-0210",
+"simplified": "了",
+"pinyin": "le"
+},
+{
+"id": "L1-0211",
+"simplified": "累",
+"pinyin": "lèi"
+},
+{
+"id": "L1-0212",
+"simplified": "冷",
+"pinyin": "lěng"
+},
+{
+"id": "L1-0213",
+"simplified": "里",
+"pinyin": "lǐ"
+},
+{
+"id": "L1-0214",
+"simplified": "里边",
+"pinyin": "lǐbian"
+},
+{
+"id": "L1-0215",
+"simplified": "两",
+"pinyin": "liǎng"
+},
+{
+"id": "L1-0216",
+"simplified": "零|〇",
+"pinyin": "líng|líng"
+},
+{
+"id": "L1-0217",
+"simplified": "六",
+"pinyin": "liù"
+},
+{
+"id": "L1-0218",
+"simplified": "楼",
+"pinyin": "lóu"
+},
+{
+"id": "L1-0219",
+"simplified": "楼上",
+"pinyin": "lóu shàng"
+},
+{
+"id": "L1-0220",
+"simplified": "楼下",
+"pinyin": "lóu xià"
+},
+{
+"id": "L1-0221",
+"simplified": "路",
+"pinyin": "lù"
+},
+{
+"id": "L1-0222",
+"simplified": "路口",
+"pinyin": "lùkǒu"
+},
+{
+"id": "L1-0223",
+"simplified": "路上",
+"pinyin": "lùshang"
+},
+{
+"id": "L1-0224",
+"simplified": "妈妈|妈",
+"pinyin": "māma|mā"
+},
+{
+"id": "L1-0225",
+"simplified": "马路",
+"pinyin": "mǎlù"
+},
+{
+"id": "L1-0226",
+"simplified": "马上",
+"pinyin": "mǎshàng"
+},
+{
+"id": "L1-0227",
+"simplified": "吗",
+"pinyin": "ma"
+},
+{
+"id": "L1-0228",
+"simplified": "买",
+"pinyin": "mǎi"
+},
+{
+"id": "L1-0229",
+"simplified": "慢",
+"pinyin": "màn"
+},
+{
+"id": "L1-0230",
+"simplified": "忙",
+"pinyin": "máng"
+},
+{
+"id": "L1-0231",
+"simplified": "毛",
+"pinyin": "máo"
+},
+{
+"id": "L1-0232",
+"simplified": "没",
+"pinyin": "méi"
+},
+{
+"id": "L1-0233",
+"simplified": "没关系",
+"pinyin": "méi guānxi"
+},
+{
+"id": "L1-0234",
+"simplified": "没什么",
+"pinyin": "méi shénme"
+},
+{
+"id": "L1-0235",
+"simplified": "没事儿",
+"pinyin": "méishìr"
+},
+{
+"id": "L1-0236",
+"simplified": "没有",
+"pinyin": "méiyǒu"
+},
+{
+"id": "L1-0237",
+"simplified": "妹妹|妹",
+"pinyin": "mèimei|mèi"
+},
+{
+"id": "L1-0238",
+"simplified": "门",
+"pinyin": "mén"
+},
+{
+"id": "L1-0239",
+"simplified": "门口",
+"pinyin": "ménkǒu"
+},
+{
+"id": "L1-0240",
+"simplified": "门票",
+"pinyin": "ménpiào"
+},
+{
+"id": "L1-0241",
+"simplified": "们（朋友们）",
+"pinyin": "men (péngyoumen)"
+},
+{
+"id": "L1-0242",
+"simplified": "米饭",
+"pinyin": "mǐfàn"
+},
+{
+"id": "L1-0243",
+"simplified": "面包",
+"pinyin": "miànbāo"
+},
+{
+"id": "L1-0244",
+"simplified": "面条儿",
+"pinyin": "miàntiáor"
+},
+{
+"id": "L1-0245",
+"simplified": "名字",
+"pinyin": "míngzi"
+},
+{
+"id": "L1-0246",
+"simplified": "明白",
+"pinyin": "míngbai"
+},
+{
+"id": "L1-0247",
+"simplified": "明年",
+"pinyin": "míngnián"
+},
+{
+"id": "L1-0248",
+"simplified": "明天",
+"pinyin": "míngtiān"
+},
+{
+"id": "L1-0249",
+"simplified": "拿",
+"pinyin": "ná"
+},
+{
+"id": "L1-0250",
+"simplified": "哪",
+"pinyin": "nǎ"
+},
+{
+"id": "L1-0251",
+"simplified": "哪里",
+"pinyin": "nǎlǐ"
+},
+{
+"id": "L1-0252",
+"simplified": "哪儿",
+"pinyin": "nǎr"
+},
+{
+"id": "L1-0253",
+"simplified": "哪些",
+"pinyin": "nǎxiē"
+},
+{
+"id": "L1-0254",
+"simplified": "那",
+"pinyin": "nà"
+},
+{
+"id": "L1-0255",
+"simplified": "那边",
+"pinyin": "nàbiān"
+},
+{
+"id": "L1-0256",
+"simplified": "那里",
+"pinyin": "nàlǐ"
+},
+{
+"id": "L1-0257",
+"simplified": "那儿",
+"pinyin": "nàr"
+},
+{
+"id": "L1-0258",
+"simplified": "那些",
+"pinyin": "nàxiē"
+},
+{
+"id": "L1-0259",
+"simplified": "奶",
+"pinyin": "nǎi"
+},
+{
+"id": "L1-0260",
+"simplified": "奶奶",
+"pinyin": "nǎinai"
+},
+{
+"id": "L1-0261",
+"simplified": "男",
+"pinyin": "nán"
+},
+{
+"id": "L1-0262",
+"simplified": "男孩儿",
+"pinyin": "nánháir"
+},
+{
+"id": "L1-0263",
+"simplified": "男朋友",
+"pinyin": "nánpéngyou"
+},
+{
+"id": "L1-0264",
+"simplified": "男人",
+"pinyin": "nánrén"
+},
+{
+"id": "L1-0265",
+"simplified": "男生",
+"pinyin": "nánshēng"
+},
+{
+"id": "L1-0266",
+"simplified": "南",
+"pinyin": "nán"
+},
+{
+"id": "L1-0267",
+"simplified": "南边",
+"pinyin": "nánbian"
+},
+{
+"id": "L1-0268",
+"simplified": "难",
+"pinyin": "nán"
+},
+{
+"id": "L1-0269",
+"simplified": "呢",
+"pinyin": "ne"
+},
+{
+"id": "L1-0270",
+"simplified": "能",
+"pinyin": "néng"
+},
+{
+"id": "L1-0271",
+"simplified": "你",
+"pinyin": "nǐ"
+},
+{
+"id": "L1-0272",
+"simplified": "你们",
+"pinyin": "nǐmen"
+},
+{
+"id": "L1-0273",
+"simplified": "年",
+"pinyin": "nián"
+},
+{
+"id": "L1-0274",
+"simplified": "您",
+"pinyin": "nín"
+},
+{
+"id": "L1-0275",
+"simplified": "牛奶",
+"pinyin": "niúnǎi"
+},
+{
+"id": "L1-0276",
+"simplified": "女",
+"pinyin": "nǚ"
+},
+{
+"id": "L1-0277",
+"simplified": "女儿",
+"pinyin": "nǚ'ér"
+},
+{
+"id": "L1-0278",
+"simplified": "女孩儿",
+"pinyin": "nǚháir"
+},
+{
+"id": "L1-0279",
+"simplified": "女朋友",
+"pinyin": "nǚpéngyou"
+},
+{
+"id": "L1-0280",
+"simplified": "女人",
+"pinyin": "nǚrén"
+},
+{
+"id": "L1-0281",
+"simplified": "女生",
+"pinyin": "nǚshēng"
+},
+{
+"id": "L1-0282",
+"simplified": "旁边",
+"pinyin": "pángbiān"
+},
+{
+"id": "L1-0283",
+"simplified": "跑",
+"pinyin": "pǎo"
+},
+{
+"id": "L1-0284",
+"simplified": "朋友",
+"pinyin": "péngyou"
+},
+{
+"id": "L1-0285",
+"simplified": "票",
+"pinyin": "piào"
+},
+{
+"id": "L1-0286",
+"simplified": "七",
+"pinyin": "qī"
+},
+{
+"id": "L1-0287",
+"simplified": "起",
+"pinyin": "qǐ"
+},
+{
+"id": "L1-0288",
+"simplified": "起床",
+"pinyin": "qǐchuáng"
+},
+{
+"id": "L1-0289",
+"simplified": "起来",
+"pinyin": "qǐlái"
+},
+{
+"id": "L1-0290",
+"simplified": "汽车",
+"pinyin": "qìchē"
+},
+{
+"id": "L1-0291",
+"simplified": "前",
+"pinyin": "qián"
+},
+{
+"id": "L1-0292",
+"simplified": "前边",
+"pinyin": "qiánbian"
+},
+{
+"id": "L1-0293",
+"simplified": "前天",
+"pinyin": "qiántiān"
+},
+{
+"id": "L1-0294",
+"simplified": "钱",
+"pinyin": "qián"
+},
+{
+"id": "L1-0295",
+"simplified": "钱包",
+"pinyin": "qiánbāo"
+},
+{
+"id": "L1-0296",
+"simplified": "请",
+"pinyin": "qǐng"
+},
+{
+"id": "L1-0297",
+"simplified": "请假",
+"pinyin": "qǐngjià"
+},
+{
+"id": "L1-0298",
+"simplified": "请进",
+"pinyin": "qǐng jìn"
+},
+{
+"id": "L1-0299",
+"simplified": "请问",
+"pinyin": "qǐngwèn"
+},
+{
+"id": "L1-0300",
+"simplified": "请坐",
+"pinyin": "qǐng zuò"
+},
+{
+"id": "L1-0301",
+"simplified": "球",
+"pinyin": "qiú"
+},
+{
+"id": "L1-0302",
+"simplified": "去",
+"pinyin": "qù"
+},
+{
+"id": "L1-0303",
+"simplified": "去年",
+"pinyin": "qùnián"
+},
+{
+"id": "L1-0304",
+"simplified": "热",
+"pinyin": "rè"
+},
+{
+"id": "L1-0305",
+"simplified": "人",
+"pinyin": "rén"
+},
+{
+"id": "L1-0306",
+"simplified": "认识",
+"pinyin": "rènshi"
+},
+{
+"id": "L1-0307",
+"simplified": "认真",
+"pinyin": "rènzhēn"
+},
+{
+"id": "L1-0308",
+"simplified": "日",
+"pinyin": "rì"
+},
+{
+"id": "L1-0309",
+"simplified": "日期",
+"pinyin": "rìqī"
+},
+{
+"id": "L1-0310",
+"simplified": "肉",
+"pinyin": "ròu"
+},
+{
+"id": "L1-0311",
+"simplified": "三",
+"pinyin": "sān"
+},
+{
+"id": "L1-0312",
+"simplified": "山",
+"pinyin": "shān"
+},
+{
+"id": "L1-0313",
+"simplified": "商场",
+"pinyin": "shāngchǎng"
+},
+{
+"id": "L1-0314",
+"simplified": "商店",
+"pinyin": "shāngdiàn"
+},
+{
+"id": "L1-0315",
+"simplified": "上",
+"pinyin": "shàng"
+},
+{
+"id": "L1-0316",
+"simplified": "上班",
+"pinyin": "shàngbān"
+},
+{
+"id": "L1-0317",
+"simplified": "上边",
+"pinyin": "shàngbian"
+},
+{
+"id": "L1-0318",
+"simplified": "上车",
+"pinyin": "shàng chē"
+},
+{
+"id": "L1-0319",
+"simplified": "上次",
+"pinyin": "shàng cì"
+},
+{
+"id": "L1-0320",
+"simplified": "上课",
+"pinyin": "shàngkè"
+},
+{
+"id": "L1-0321",
+"simplified": "上网",
+"pinyin": "shàngwǎng"
+},
+{
+"id": "L1-0322",
+"simplified": "上午",
+"pinyin": "shàngwǔ"
+},
+{
+"id": "L1-0323",
+"simplified": "上学",
+"pinyin": "shàngxué"
+},
+{
+"id": "L1-0324",
+"simplified": "少",
+"pinyin": "shǎo"
+},
+{
+"id": "L1-0325",
+"simplified": "谁",
+"pinyin": "shéi/shuí"
+},
+{
+"id": "L1-0326",
+"simplified": "身上",
+"pinyin": "shēnshang"
+},
+{
+"id": "L1-0327",
+"simplified": "身体",
+"pinyin": "shēntǐ"
+},
+{
+"id": "L1-0328",
+"simplified": "什么",
+"pinyin": "shénme"
+},
+{
+"id": "L1-0329",
+"simplified": "生病",
+"pinyin": "shēngbìng"
+},
+{
+"id": "L1-0330",
+"simplified": "生气",
+"pinyin": "shēngqì"
+},
+{
+"id": "L1-0331",
+"simplified": "生日",
+"pinyin": "shēngrì"
+},
+{
+"id": "L1-0332",
+"simplified": "十",
+"pinyin": "shí"
+},
+{
+"id": "L1-0333",
+"simplified": "时候",
+"pinyin": "shíhou"
+},
+{
+"id": "L1-0334",
+"simplified": "时间",
+"pinyin": "shíjiān"
+},
+{
+"id": "L1-0335",
+"simplified": "事",
+"pinyin": "shì"
+},
+{
+"id": "L1-0336",
+"simplified": "试",
+"pinyin": "shì"
+},
+{
+"id": "L1-0337",
+"simplified": "是",
+"pinyin": "shì"
+},
+{
+"id": "L1-0338",
+"simplified": "是不是",
+"pinyin": "shì bu shì"
+},
+{
+"id": "L1-0339",
+"simplified": "手",
+"pinyin": "shǒu"
+},
+{
+"id": "L1-0340",
+"simplified": "手机",
+"pinyin": "shǒujī"
+},
+{
+"id": "L1-0341",
+"simplified": "书",
+"pinyin": "shū"
+},
+{
+"id": "L1-0342",
+"simplified": "书包",
+"pinyin": "shūbāo"
+},
+{
+"id": "L1-0343",
+"simplified": "书店",
+"pinyin": "shūdiàn"
+},
+{
+"id": "L1-0344",
+"simplified": "树",
+"pinyin": "shù"
+},
+{
+"id": "L1-0345",
+"simplified": "水",
+"pinyin": "shuǐ"
+},
+{
+"id": "L1-0346",
+"simplified": "水果",
+"pinyin": "shuǐguǒ"
+},
+{
+"id": "L1-0347",
+"simplified": "睡",
+"pinyin": "shuì"
+},
+{
+"id": "L1-0348",
+"simplified": "睡觉",
+"pinyin": "shuìjiào"
+},
+{
+"id": "L1-0349",
+"simplified": "说",
+"pinyin": "shuō"
+},
+{
+"id": "L1-0350",
+"simplified": "说话",
+"pinyin": "shuōhuà"
+},
+{
+"id": "L1-0351",
+"simplified": "四",
+"pinyin": "sì"
+},
+{
+"id": "L1-0352",
+"simplified": "送",
+"pinyin": "sòng"
+},
+{
+"id": "L1-0353",
+"simplified": "岁",
+"pinyin": "suì"
+},
+{
+"id": "L1-0354",
+"simplified": "他",
+"pinyin": "tā"
+},
+{
+"id": "L1-0355",
+"simplified": "他们",
+"pinyin": "tāmen"
+},
+{
+"id": "L1-0356",
+"simplified": "她",
+"pinyin": "tā"
+},
+{
+"id": "L1-0357",
+"simplified": "她们",
+"pinyin": "tāmen"
+},
+{
+"id": "L1-0358",
+"simplified": "太",
+"pinyin": "tài"
+},
+{
+"id": "L1-0359",
+"simplified": "天",
+"pinyin": "tiān"
+},
+{
+"id": "L1-0360",
+"simplified": "天气",
+"pinyin": "tiānqì"
+},
+{
+"id": "L1-0361",
+"simplified": "听",
+"pinyin": "tīng"
+},
+{
+"id": "L1-0362",
+"simplified": "听到",
+"pinyin": "tīngdào"
+},
+{
+"id": "L1-0363",
+"simplified": "听见",
+"pinyin": "tīngjiàn"
+},
+{
+"id": "L1-0364",
+"simplified": "听写",
+"pinyin": "tīngxiě"
+},
+{
+"id": "L1-0365",
+"simplified": "同学",
+"pinyin": "tóngxué"
+},
+{
+"id": "L1-0366",
+"simplified": "图书馆",
+"pinyin": "túshūguǎn"
+},
+{
+"id": "L1-0367",
+"simplified": "外",
+"pinyin": "wài"
+},
+{
+"id": "L1-0368",
+"simplified": "外边",
+"pinyin": "wàibian"
+},
+{
+"id": "L1-0369",
+"simplified": "外国",
+"pinyin": "wàiguó"
+},
+{
+"id": "L1-0370",
+"simplified": "外语",
+"pinyin": "wàiyǔ"
+},
+{
+"id": "L1-0371",
+"simplified": "玩儿",
+"pinyin": "wánr"
+},
+{
+"id": "L1-0372",
+"simplified": "晚",
+"pinyin": "wǎn"
+},
+{
+"id": "L1-0373",
+"simplified": "晚饭",
+"pinyin": "wǎnfàn"
+},
+{
+"id": "L1-0374",
+"simplified": "晚上",
+"pinyin": "wǎnshang"
+},
+{
+"id": "L1-0375",
+"simplified": "网上",
+"pinyin": "wǎng shang"
+},
+{
+"id": "L1-0376",
+"simplified": "网友",
+"pinyin": "wǎngyǒu"
+},
+{
+"id": "L1-0377",
+"simplified": "忘",
+"pinyin": "wàng"
+},
+{
+"id": "L1-0378",
+"simplified": "忘记",
+"pinyin": "wàngjì"
+},
+{
+"id": "L1-0379",
+"simplified": "问",
+"pinyin": "wèn"
+},
+{
+"id": "L1-0380",
+"simplified": "我",
+"pinyin": "wǒ"
+},
+{
+"id": "L1-0381",
+"simplified": "我们",
+"pinyin": "wǒmen"
+},
+{
+"id": "L1-0382",
+"simplified": "五",
+"pinyin": "wǔ"
+},
+{
+"id": "L1-0383",
+"simplified": "午饭",
+"pinyin": "wǔfàn"
+},
+{
+"id": "L1-0384",
+"simplified": "西",
+"pinyin": "xī"
+},
+{
+"id": "L1-0385",
+"simplified": "西边",
+"pinyin": "xībian"
+},
+{
+"id": "L1-0386",
+"simplified": "洗",
+"pinyin": "xǐ"
+},
+{
+"id": "L1-0387",
+"simplified": "洗手间",
+"pinyin": "xǐshǒujiān"
+},
+{
+"id": "L1-0388",
+"simplified": "喜欢",
+"pinyin": "xǐhuan"
+},
+{
+"id": "L1-0389",
+"simplified": "下",
+"pinyin": "xià"
+},
+{
+"id": "L1-0390",
+"simplified": "下班",
+"pinyin": "xiàbān"
+},
+{
+"id": "L1-0391",
+"simplified": "下边",
+"pinyin": "xiàbian"
+},
+{
+"id": "L1-0392",
+"simplified": "下车",
+"pinyin": "xià chē"
+},
+{
+"id": "L1-0393",
+"simplified": "下次",
+"pinyin": "xià cì"
+},
+{
+"id": "L1-0394",
+"simplified": "下课",
+"pinyin": "xiàkè"
+},
+{
+"id": "L1-0395",
+"simplified": "下午",
+"pinyin": "xiàwǔ"
+},
+{
+"id": "L1-0396",
+"simplified": "下雨",
+"pinyin": "xià yǔ"
+},
+{
+"id": "L1-0397",
+"simplified": "先",
+"pinyin": "xiān"
+},
+{
+"id": "L1-0398",
+"simplified": "先生",
+"pinyin": "xiānsheng"
+},
+{
+"id": "L1-0399",
+"simplified": "现在",
+"pinyin": "xiànzài"
+},
+{
+"id": "L1-0400",
+"simplified": "想",
+"pinyin": "xiǎng"
+},
+{
+"id": "L1-0401",
+"simplified": "小",
+"pinyin": "xiǎo"
+},
+{
+"id": "L1-0402",
+"simplified": "小孩儿",
+"pinyin": "xiǎoháir"
+},
+{
+"id": "L1-0403",
+"simplified": "小姐",
+"pinyin": "xiǎojiě"
+},
+{
+"id": "L1-0404",
+"simplified": "小朋友",
+"pinyin": "xiǎopéngyǒu"
+},
+{
+"id": "L1-0405",
+"simplified": "小时",
+"pinyin": "xiǎoshí"
+},
+{
+"id": "L1-0406",
+"simplified": "小学",
+"pinyin": "xiǎoxué"
+},
+{
+"id": "L1-0407",
+"simplified": "小学生",
+"pinyin": "xiǎoxuéshēng"
+},
+{
+"id": "L1-0408",
+"simplified": "笑",
+"pinyin": "xiào"
+},
+{
+"id": "L1-0409",
+"simplified": "写",
+"pinyin": "xiě"
+},
+{
+"id": "L1-0410",
+"simplified": "谢谢",
+"pinyin": "xièxie"
+},
+{
+"id": "L1-0411",
+"simplified": "新",
+"pinyin": "xīn"
+},
+{
+"id": "L1-0412",
+"simplified": "新年",
+"pinyin": "xīnnián"
+},
+{
+"id": "L1-0413",
+"simplified": "星期",
+"pinyin": "xīngqī"
+},
+{
+"id": "L1-0414",
+"simplified": "星期日",
+"pinyin": "xīngqīrì"
+},
+{
+"id": "L1-0415",
+"simplified": "星期天",
+"pinyin": "xīngqītiān"
+},
+{
+"id": "L1-0416",
+"simplified": "行",
+"pinyin": "xíng"
+},
+{
+"id": "L1-0417",
+"simplified": "休息",
+"pinyin": "xiūxi"
+},
+{
+"id": "L1-0418",
+"simplified": "学",
+"pinyin": "xué"
+},
+{
+"id": "L1-0419",
+"simplified": "学生",
+"pinyin": "xuéshēng"
+},
+{
+"id": "L1-0420",
+"simplified": "学习",
+"pinyin": "xuéxí"
+},
+{
+"id": "L1-0421",
+"simplified": "学校",
+"pinyin": "xuéxiào"
+},
+{
+"id": "L1-0422",
+"simplified": "学院",
+"pinyin": "xuéyuàn"
+},
+{
+"id": "L1-0423",
+"simplified": "要",
+"pinyin": "yào"
+},
+{
+"id": "L1-0424",
+"simplified": "爷爷",
+"pinyin": "yéye"
+},
+{
+"id": "L1-0425",
+"simplified": "也",
+"pinyin": "yě"
+},
+{
+"id": "L1-0426",
+"simplified": "页",
+"pinyin": "yè"
+},
+{
+"id": "L1-0427",
+"simplified": "一",
+"pinyin": "yī"
+},
+{
+"id": "L1-0428",
+"simplified": "衣服",
+"pinyin": "yīfu"
+},
+{
+"id": "L1-0429",
+"simplified": "医生",
+"pinyin": "yīshēng"
+},
+{
+"id": "L1-0430",
+"simplified": "医院",
+"pinyin": "yīyuàn"
+},
+{
+"id": "L1-0431",
+"simplified": "一半",
+"pinyin": "yībàn"
+},
+{
+"id": "L1-0432",
+"simplified": "一会儿",
+"pinyin": "yīhuìr"
+},
+{
+"id": "L1-0433",
+"simplified": "一块儿",
+"pinyin": "yīkuàir"
+},
+{
+"id": "L1-0434",
+"simplified": "一下儿",
+"pinyin": "yīxiàr"
+},
+{
+"id": "L1-0435",
+"simplified": "一样",
+"pinyin": "yīyàng"
+},
+{
+"id": "L1-0436",
+"simplified": "一边",
+"pinyin": "yībiān"
+},
+{
+"id": "L1-0437",
+"simplified": "一点儿",
+"pinyin": "yīdiǎnr"
+},
+{
+"id": "L1-0438",
+"simplified": "一起",
+"pinyin": "yīqǐ"
+},
+{
+"id": "L1-0439",
+"simplified": "一些",
+"pinyin": "yīxiē"
+},
+{
+"id": "L1-0440",
+"simplified": "用",
+"pinyin": "yòng"
+},
+{
+"id": "L1-0441",
+"simplified": "有",
+"pinyin": "yǒu"
+},
+{
+"id": "L1-0442",
+"simplified": "有的",
+"pinyin": "yǒude"
+},
+{
+"id": "L1-0443",
+"simplified": "有名",
+"pinyin": "yǒumíng"
+},
+{
+"id": "L1-0444",
+"simplified": "有时候|有时",
+"pinyin": "yǒushíhou|yǒushí"
+},
+{
+"id": "L1-0445",
+"simplified": "有（一）些",
+"pinyin": "yǒu(yī)xiē"
+},
+{
+"id": "L1-0446",
+"simplified": "有用",
+"pinyin": "yǒuyòng"
+},
+{
+"id": "L1-0447",
+"simplified": "右",
+"pinyin": "yòu"
+},
+{
+"id": "L1-0448",
+"simplified": "右边",
+"pinyin": "yòubian"
+},
+{
+"id": "L1-0449",
+"simplified": "雨",
+"pinyin": "yǔ"
+},
+{
+"id": "L1-0450",
+"simplified": "元",
+"pinyin": "yuán"
+},
+{
+"id": "L1-0451",
+"simplified": "远",
+"pinyin": "yuǎn"
+},
+{
+"id": "L1-0452",
+"simplified": "月",
+"pinyin": "yuè"
+},
+{
+"id": "L1-0453",
+"simplified": "再",
+"pinyin": "zài"
+},
+{
+"id": "L1-0454",
+"simplified": "再见",
+"pinyin": "zàijiàn"
+},
+{
+"id": "L1-0455",
+"simplified": "在",
+"pinyin": "zài"
+},
+{
+"id": "L1-0456",
+"simplified": "在家",
+"pinyin": "zàijiā"
+},
+{
+"id": "L1-0457",
+"simplified": "早",
+"pinyin": "zǎo"
+},
+{
+"id": "L1-0458",
+"simplified": "早饭",
+"pinyin": "zǎofàn"
+},
+{
+"id": "L1-0459",
+"simplified": "早上",
+"pinyin": "zǎoshang"
+},
+{
+"id": "L1-0460",
+"simplified": "怎么",
+"pinyin": "zěnme"
+},
+{
+"id": "L1-0461",
+"simplified": "站",
+"pinyin": "zhàn"
+},
+{
+"id": "L1-0462",
+"simplified": "找",
+"pinyin": "zhǎo"
+},
+{
+"id": "L1-0463",
+"simplified": "找到",
+"pinyin": "zhǎodào"
+},
+{
+"id": "L1-0464",
+"simplified": "这",
+"pinyin": "zhè"
+},
+{
+"id": "L1-0465",
+"simplified": "这边",
+"pinyin": "zhèbiān"
+},
+{
+"id": "L1-0466",
+"simplified": "这里",
+"pinyin": "zhèlǐ"
+},
+{
+"id": "L1-0467",
+"simplified": "这儿",
+"pinyin": "zhèr"
+},
+{
+"id": "L1-0468",
+"simplified": "这些",
+"pinyin": "zhèxiē"
+},
+{
+"id": "L1-0469",
+"simplified": "着",
+"pinyin": "zhe"
+},
+{
+"id": "L1-0470",
+"simplified": "真",
+"pinyin": "zhēn"
+},
+{
+"id": "L1-0471",
+"simplified": "真的",
+"pinyin": "zhēn de"
+},
+{
+"id": "L1-0472",
+"simplified": "正",
+"pinyin": "zhèng"
+},
+{
+"id": "L1-0473",
+"simplified": "正在",
+"pinyin": "zhèngzài"
+},
+{
+"id": "L1-0474",
+"simplified": "知道",
+"pinyin": "zhīdào"
+},
+{
+"id": "L1-0475",
+"simplified": "知识",
+"pinyin": "zhīshi"
+},
+{
+"id": "L1-0476",
+"simplified": "中",
+"pinyin": "zhōng"
+},
+{
+"id": "L1-0477",
+"simplified": "中国",
+"pinyin": "Zhōngguó"
+},
+{
+"id": "L1-0478",
+"simplified": "中间",
+"pinyin": "zhōngjiān"
+},
+{
+"id": "L1-0479",
+"simplified": "中文",
+"pinyin": "Zhōngwén"
+},
+{
+"id": "L1-0480",
+"simplified": "中午",
+"pinyin": "zhōngwǔ"
+},
+{
+"id": "L1-0481",
+"simplified": "中学",
+"pinyin": "zhōngxué"
+},
+{
+"id": "L1-0482",
+"simplified": "中学生",
+"pinyin": "zhōngxuéshēng"
+},
+{
+"id": "L1-0483",
+"simplified": "重",
+"pinyin": "zhòng"
+},
+{
+"id": "L1-0484",
+"simplified": "重要",
+"pinyin": "zhòngyào"
+},
+{
+"id": "L1-0485",
+"simplified": "住",
+"pinyin": "zhù"
+},
+{
+"id": "L1-0486",
+"simplified": "准备",
+"pinyin": "zhǔnbèi"
+},
+{
+"id": "L1-0487",
+"simplified": "桌子",
+"pinyin": "zhuōzi"
+},
+{
+"id": "L1-0488",
+"simplified": "字",
+"pinyin": "zì"
+},
+{
+"id": "L1-0489",
+"simplified": "子（桌子）",
+"pinyin": "zi (zhuōzi)"
+},
+{
+"id": "L1-0490",
+"simplified": "走",
+"pinyin": "zǒu"
+},
+{
+"id": "L1-0491",
+"simplified": "走路",
+"pinyin": "zǒulù"
+},
+{
+"id": "L1-0492",
+"simplified": "最",
+"pinyin": "zuì"
+},
+{
+"id": "L1-0493",
+"simplified": "最好",
+"pinyin": "zuìhǎo"
+},
+{
+"id": "L1-0494",
+"simplified": "最后",
+"pinyin": "zuìhòu"
+},
+{
+"id": "L1-0495",
+"simplified": "昨天",
+"pinyin": "zuótiān"
+},
+{
+"id": "L1-0496",
+"simplified": "左",
+"pinyin": "zuǒ"
+},
+{
+"id": "L1-0497",
+"simplified": "左边",
+"pinyin": "zuǒbian"
+},
+{
+"id": "L1-0498",
+"simplified": "坐",
+"pinyin": "zuò"
+},
+{
+"id": "L1-0499",
+"simplified": "坐下",
+"pinyin": "zuò xia"
+},
+{
+"id": "L1-0500",
+"simplified": "做",
+"pinyin": "zuò"
+}
+]
+}

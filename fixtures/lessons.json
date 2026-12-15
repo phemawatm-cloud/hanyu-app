@@ -1,0 +1,87 @@
+{
+  "note": "synthetic fixture, not real data",
+  "lessons": [
+    {
+      "id": "fx-01",
+      "title": "ทักทาย (ตัวอย่าง)",
+      "words": [
+        {
+          "id": "w001",
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "thai": "สวัสดี",
+          "reviewed": false
+        },
+        {
+          "id": "w002",
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "thai": "ขอบคุณ",
+          "reviewed": false
+        },
+        {
+          "id": "w003",
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "thai": "ลาก่อน",
+          "reviewed": false
+        },
+        {
+          "id": "w004",
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "thai": "ฉัน",
+          "reviewed": false
+        },
+        {
+          "id": "w005",
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "thai": "คุณ",
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "fx-02",
+      "title": "เครื่องดื่ม (ตัวอย่าง)",
+      "words": [
+        {
+          "id": "w006",
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "thai": "ดื่ม",
+          "reviewed": false
+        },
+        {
+          "id": "w007",
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "thai": "น้ำ",
+          "reviewed": false
+        },
+        {
+          "id": "w008",
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "thai": "ชา",
+          "reviewed": false
+        },
+        {
+          "id": "w009",
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "thai": "กิน",
+          "reviewed": false
+        },
+        {
+          "id": "w010",
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "thai": "ข้าวสวย",
+          "reviewed": false
+        }
+      ]
+    }
+  ]
+}

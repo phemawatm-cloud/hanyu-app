@@ -1,0 +1,8 @@
+Reference audio in this folder was generated offline on 2026-12-15 with:
+  Model:   Kokoro-82M-v1.1-zh (hexgrad), file kokoro-v1_1-zh.pth, sha256 b1d8410fa44dfb5c15471fd6c4225ea6b4e9ac7fa03c98e8bea47a9928476e2b
+  Source:  https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+  License: Apache License 2.0 (as stated on the model card)
+  Voices:  zf_001 (female), zm_011 (male) from the same repository (voices/*.pt)
+  Text:    content/hsk1.json (written by Claude, not reviewed by a Chinese speaker)
+Audio is synthetic speech. Pronunciation and tones have not been checked by a Chinese speaker (ISS-001).
+Command: npm run make:audio   (the script blocks the network and records zero attempts in audio-manifest.json)

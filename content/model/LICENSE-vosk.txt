@@ -1,0 +1,4 @@
+Speech recognition files in this folder (copied from the P0 evaluation, no new download):
+  vosk.js            vosk-browser 0.0.8 (Apache-2.0), npm package "vosk-browser", WebAssembly build of Vosk/Kaldi
+  model-cn.bin    vosk-model-small-cn-0.22 (Apache-2.0), https://alphacephei.com/vosk/models, a tar.gz archive kept under a neutral file name so web servers do not decompress it on the way (vosk-browser unpacks it itself)
+Both run only inside the browser on the learner's device. Recognition accuracy was measured on synthetic speech only (docs/p0-tool-evaluation.md).

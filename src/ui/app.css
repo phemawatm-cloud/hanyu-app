@@ -1,0 +1,52 @@
+:root {
+  --paper: #FAF6EE; --card: #F1EADB; --ink: #1F1B16; --soft: #5B534A; --accent: #B3261E; --on-accent: #FFFFFF;
+  --good: #2E6B3A; --warn: #7A5200; --line: #8C8173;
+  --font-th: system-ui, -apple-system, "Sarabun", "Noto Sans Thai", "Thonburi", sans-serif;
+  --font-han: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  --r-sm: 6px; --r-md: 12px; --r-lg: 20px; color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #1A1714; --card: #26221D; --ink: #F3EDE1; --soft: #BDB3A3; --accent: #E5604F; --on-accent: #1A1714; --good: #7FCB8D; --warn: #E3B04B; --line: #8C8173; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--font-th); }
+h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.3 } h2 { font-size: 20px; margin: 20px 0 8px } h3 { font-size: 17px; margin: 12px 0 4px }
+p { margin: 8px 0 }
+.han { font-family: var(--font-han); line-height: 1.2 }
+.han-xl { font-size: 72px } .han-lg { font-size: 44px } .han-md { font-size: 28px }
+.soft { color: var(--soft) } .small { font-size: 14px }
+.good { color: var(--good) } .bad { color: var(--accent) } .warn { color: var(--warn) }
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center } .stack > * + * { margin-top: 12px }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)) }
+.card { background: var(--card); border-radius: var(--r-md); padding: 16px; border: 1px solid transparent }
+.card.link { display: block; color: inherit; text-decoration: none; border-color: var(--line) }
+a { color: var(--accent) }
+button, .btn { min-height: 44px; min-width: 44px; padding: 0 18px; border-radius: var(--r-md); font: inherit; cursor: pointer; border: 2px solid var(--accent); background: transparent; color: var(--accent); display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none }
+button.primary, .btn.primary { background: var(--accent); color: var(--on-accent) }
+button:disabled { opacity: .55; cursor: not-allowed; border-style: dashed }
+button.quiet { border-color: var(--line); color: var(--ink) }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px }
+.choice { width: 100%; justify-content: flex-start; text-align: left; border-color: var(--line); color: var(--ink); padding: 10px 14px; min-height: 52px }
+.choice.right { border-color: var(--good); border-width: 3px } .choice.wrong { border-color: var(--accent); border-width: 3px; border-style: dashed }
+.tag { display: inline-block; border: 1.5px solid var(--warn); color: var(--warn); border-radius: var(--r-sm); padding: 0 8px; font-size: 13px; line-height: 22px; white-space: nowrap }
+.tag.mode { border-color: var(--ink); color: var(--ink); font-weight: 600; white-space: normal; line-height: 1.3; padding: 2px 8px; min-width: 0 }
+.bar { height: 12px; border-radius: 6px; background: var(--card); border: 1px solid var(--line); overflow: hidden } .bar > i { display: block; height: 100%; background: var(--good) }
+.notice { border-left: 5px solid var(--warn); background: var(--card); padding: 10px 14px; border-radius: var(--r-sm) }
+.notice.err { border-left-color: var(--accent) }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0) }
+table { border-collapse: collapse; width: 100%; table-layout: fixed } th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; vertical-align: top }
+.spin { width: 28px; height: 28px; border: 4px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: spin 1s linear infinite }
+@keyframes spin { to { transform: rotate(360deg) } } @media (prefers-reduced-motion: reduce) { .spin { animation: none } }
+dialog { border: 2px solid var(--ink); border-radius: var(--r-lg); background: var(--paper); color: var(--ink); max-width: min(520px, 92vw); padding: 20px }
+dialog::backdrop { background: rgba(0, 0, 0, .55) }
+.shell { max-width: 880px; margin: 0 auto; padding: 0 16px 96px }
+header.top { display: flex; align-items: center; gap: 12px; padding: 12px 0; position: sticky; top: 0; background: var(--paper); z-index: 5; border-bottom: 1px solid var(--line) }
+header.top img { width: 40px; height: 40px; flex: none }
+header.top > * { min-width: 0 }
+nav.tabs { position: fixed; bottom: 0; left: 0; right: 0; background: var(--paper); border-top: 1px solid var(--line); display: flex; justify-content: center; gap: 4px; padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); z-index: 5; flex-wrap: wrap }
+nav.tabs a { min-height: 44px; min-width: 64px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border-radius: var(--r-md); color: var(--ink); text-decoration: none; font-size: 15px }
+nav.tabs a[aria-current="page"] { background: var(--accent); color: var(--on-accent) }
+canvas.pad { width: min(100%, 360px); aspect-ratio: 1; background: var(--card); border: 2px solid var(--ink); border-radius: var(--r-md); touch-action: none; display: block }
+.dialog-inline { border: 2px solid var(--ink); border-radius: var(--r-lg); background: var(--paper); padding: 20px; max-width: 520px }
+.frame { border: 1px dashed var(--line); border-radius: var(--r-md); padding: 12px; margin: 8px 0 24px }
+.frame > .label { font-size: 13px; color: var(--soft); margin: 0 0 8px }

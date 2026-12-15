@@ -1,0 +1,16 @@
+{
+  "note": "synthetic fixture, not real data",
+  "progress": {
+    "schemaVersion": 1,
+    "completedLessons": [
+      "fx-01"
+    ],
+    "reviews": [
+      {
+        "wordId": "w002",
+        "level": 1,
+        "dueOn": "2030-01-01"
+      }
+    ]
+  }
+}
