@@ -3,6 +3,7 @@
   import QuizDone from '../components/QuizDone.svelte';
   import StateBox from '../components/StateBox.svelte';
   import Unreviewed from '../components/Unreviewed.svelte';
+  import { randomSeed, shuffled } from '../shuffle.ts';
   import type { SkillResult, Word } from '../../core/ports.ts';
   import { TONE_NOTICE_TH, type SpeakingOutcome } from '../../core/speaking.ts';
   import type { Load, SpeakData, WordOutcome } from '../types.ts';
@@ -10,8 +11,8 @@
     view: Load<SpeakData>; play: (id: string) => Promise<void>; attempt: (w: Word) => Promise<SpeakingOutcome>;
     onrequestmic: () => void; onfinish: (r: SkillResult, words?: WordOutcome[]) => void; embedded?: boolean; saved?: boolean; onretry?: () => void } = $props();
   type Phase = { k: 'idle' } | { k: 'listening' } | { k: 'outcome'; o: SpeakingOutcome } | { k: 'rated'; correct: boolean };
-  let i = $state(0); let phase = $state<Phase>({ k: 'idle' }); let results = $state<boolean[]>([]); let done = $state(false);
-  const words = $derived(view.kind === 'ready' ? view.data.words : []);
+  let i = $state(0); let phase = $state<Phase>({ k: 'idle' }); let results = $state<boolean[]>([]); let done = $state(false); const seed = randomSeed();
+  const words = $derived(view.kind === 'ready' ? shuffled(view.data.words, seed) : []);
   const w = $derived(words[i]);
   const result = $derived({ correct: results.filter(Boolean).length, total: results.length });
   async function speak() { if (!w) return; phase = { k: 'listening' }; phase = { k: 'outcome', o: await attempt(w) }; }

@@ -162,3 +162,21 @@ test('DEC-062 / DEC-063: the screens report per-word outcomes and the app persis
   assert.match(read('src/ui/App.svelte'), /mode: services\.mode\.mode/);
   assert.match(read('src/app/main.ts'), /initialMode: saved\.mode/);
 });
+
+test('UI-005: question order and answer positions are reshuffled for every attempt (not lesson order, not predictable)', async () => {
+  const { randomSeed, shuffled } = await import('../../src/ui/shuffle.ts');
+  const items = Array.from({ length: 10 }, (_, i) => i + 1);
+  const seeds = new Set(Array.from({ length: 20 }, () => randomSeed()));
+  assert.equal(seeds.size, 20, 'seeds must differ between attempts');
+  const orders = new Set([...seeds].map((s) => shuffled(items, s).join(',')));
+  assert.ok(orders.size >= 15, 'orders must vary between attempts');
+  assert.ok(![...seeds].some((s) => shuffled(items, s).join(',') === items.join(',')), 'a shuffle returned the lesson order');
+  for (const s of seeds) assert.deepEqual([...shuffled(items, s)].sort((a, b) => a - b), items, 'no question lost or repeated');
+  assert.deepEqual(shuffled(items, 'same'), shuffled(items, 'same'), 'one attempt keeps one order');
+  for (const f of ['Listen', 'Read', 'Speak']) {
+    const src = readFileSync(`src/ui/screens/${f}.svelte`, 'utf8');
+    assert.match(src, /randomSeed\(\)/, `${f} does not reseed`);
+    assert.match(src, /shuffled\(/, `${f} does not shuffle questions`);
+  }
+  for (const f of ['Listen', 'Read']) assert.match(readFileSync(`src/ui/screens/${f}.svelte`, 'utf8'), /<Choices seed=\{`\$\{seed\}:/, `${f} options keep a fixed seed`);
+});
